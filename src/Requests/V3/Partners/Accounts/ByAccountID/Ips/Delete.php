@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Partners\Accounts\ByAccountID\Ips;
 /**
  * RemoveAccountIPsRequest
  */
-final class Delete extends \Dmorenof\SdkRuntime\DTO
+final class Delete extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ips',

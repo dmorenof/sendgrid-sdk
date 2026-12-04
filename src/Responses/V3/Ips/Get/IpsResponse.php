@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Ips\Get;
 
-final class IpsResponse extends \Dmorenof\SdkRuntime\DTO
+final class IpsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'assigned_at',

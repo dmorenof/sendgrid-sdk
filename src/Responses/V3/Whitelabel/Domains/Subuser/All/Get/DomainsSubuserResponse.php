@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Whitelabel\Domains\Subuser\All\Get;
 
-final class DomainsSubuserResponse extends \Dmorenof\SdkRuntime\DTO
+final class DomainsSubuserResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'automatic_security',

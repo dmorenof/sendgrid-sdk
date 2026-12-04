@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Whitelabel\Domains\ById\Validate;
 
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID of the authenticated domain.

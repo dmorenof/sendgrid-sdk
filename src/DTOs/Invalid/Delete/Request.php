@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Invalid\Delete;
 
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The error message tells you the cause of failure.

@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Verified\Sender;
  * Verified Sender Request Schema
  * Example: {"nickname":"Orders","from_email":"orders&#64;example.com","from_name":"Example Orders","reply_to":"orders&#64;example.com","reply_to_name":"Example Orders","address":"1234 Fake St","address2":"PO Box 1234","state":"CA","city":"San Francisco","country":"USA","zip":"94105"}
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'from_email',

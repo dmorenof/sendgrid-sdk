@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Mail;
  * Mail Batch ID
  * Example: {"batch_id":"HkJ5yLYULb7Rj8GKSx7u025ouWVlMgAi"}
  */
-final class BatchId extends \Dmorenof\SdkRuntime\DTO
+final class BatchId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'batch_id',

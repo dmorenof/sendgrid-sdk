@@ -33,7 +33,7 @@ composer require sdk-generator/sendgrid-sdk
 
 ```php
 <?php
-use Dmorenof\SdkRuntime\Security\SecurityCredentials;
+use SDKGenerator\Runtime\Security\SecurityCredentials;
 use SendGridSDK\Configuration;
 use SendGridSDK\TwilioSendGridV3APISDK;
 use SendGridSDK\V3\ApiKeys;
@@ -73,7 +73,7 @@ The same example is in [examples/quickstart.php](examples/quickstart.php). Every
 ## Handling errors
 
 ```php
-use Dmorenof\SdkRuntime\ApiException;
+use SDKGenerator\Runtime\ApiException;
 
 try {
     // ... any call from the quick start

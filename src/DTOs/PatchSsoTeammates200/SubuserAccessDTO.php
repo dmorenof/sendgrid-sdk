@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\PatchSsoTeammates200;
 /**
  * An array of Subusers to which the Teammate has access.
  */
-final class SubuserAccessDTO extends \Dmorenof\SdkRuntime\DTO
+final class SubuserAccessDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates if the Subuser is active for the SendGrid account.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Suppression\Blocks\Get;
 
-final class SuppressionBlocksResponse extends \Dmorenof\SdkRuntime\DTO
+final class SuppressionBlocksResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

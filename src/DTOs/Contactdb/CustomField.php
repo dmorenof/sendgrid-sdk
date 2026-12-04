@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Contactdb;
  * ContactDB Custom field schema.
  * Example: {"name":"first_name","type":"text"}
  */
-final class CustomField extends \Dmorenof\SdkRuntime\DTO
+final class CustomField extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The name of the field

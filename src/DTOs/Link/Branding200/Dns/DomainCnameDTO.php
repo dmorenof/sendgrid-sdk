@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Link\Branding200\Dns;
 /**
  * The DNS record generated to point to your link branding subdomain.
  */
-final class DomainCnameDTO extends \Dmorenof\SdkRuntime\DTO
+final class DomainCnameDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'data',

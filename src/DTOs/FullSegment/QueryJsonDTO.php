@@ -7,6 +7,6 @@ namespace SendGridSDK\DTOs\FullSegment;
 /**
  * AST representation of the query DSL
  */
-final class QueryJsonDTO extends \Dmorenof\SdkRuntime\DTO
+final class QueryJsonDTO extends \SDKGenerator\Runtime\DTO
 {
 }

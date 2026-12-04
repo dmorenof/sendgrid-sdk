@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Contact;
 /**
  * contact-details3
  */
-final class Details3 extends \Dmorenof\SdkRuntime\DTO
+final class Details3 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created_at',

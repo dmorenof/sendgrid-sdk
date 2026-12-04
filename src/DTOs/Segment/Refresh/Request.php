@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Segment\Refresh;
  * segment_refresh_request
  * Example: {"user_time_zone":"America/Chicago"}
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'user_time_zone',

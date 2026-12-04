@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Requests\V3\Marketing\Senders\Post;
 
-final class SendersFromRequest extends \Dmorenof\SdkRuntime\DTO
+final class SendersFromRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'email',

@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Ips\Pools\ByPoolName\Ips;
 /**
  * Example: {"ip":"0.0.0.0"}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The IP address that you want to add to the named pool.

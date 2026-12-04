@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Whitelabel\Domains\ByDomainId\Patch\ResponseI
 /**
  * A DNS record.
  */
-final class DnsDkim1Response extends \Dmorenof\SdkRuntime\DTO
+final class DnsDkim1Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'data',

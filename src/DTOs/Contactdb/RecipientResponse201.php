@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Contactdb;
  * ContactDB: Recipient response
  * Example: {"error_count":1,"error_indices":[2],"new_count":2,"persisted_recipients":["YUBh","bWlsbGVyQG1pbGxlci50ZXN0"],"updated_count":0,"errors":[{"message":"Invalid email.","error_indices":[2]}]}
  */
-final class RecipientResponse201 extends \Dmorenof\SdkRuntime\DTO
+final class RecipientResponse201 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'error_count',

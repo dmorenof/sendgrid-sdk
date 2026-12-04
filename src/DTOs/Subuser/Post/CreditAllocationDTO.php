@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Subuser\Post;
 
-final class CreditAllocationDTO extends \Dmorenof\SdkRuntime\DTO
+final class CreditAllocationDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $type;
 

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DeleteParams\V3\Marketing\Senders;
 
-final class ById extends \Dmorenof\SdkRuntime\DTO
+final class ById extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

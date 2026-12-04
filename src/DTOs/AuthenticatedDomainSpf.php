@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * Domain Authentication
  */
-final class AuthenticatedDomainSpf extends \Dmorenof\SdkRuntime\DTO
+final class AuthenticatedDomainSpf extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'automatic_security',

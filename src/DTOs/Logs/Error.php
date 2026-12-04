@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Logs;
 
-final class Error extends \Dmorenof\SdkRuntime\DTO
+final class Error extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Seq\Metadata;
 
-final class NextParamsDTO extends \Dmorenof\SdkRuntime\DTO
+final class NextParamsDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The `after_key` property represents the last processed key. If the `after_key` property is `null`, there are no more entries available.

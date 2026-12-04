@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Ips;
 /**
  * Example: {"count":90323478,"subusers":["subuser1","subuser2"],"warmup":true,"user_can_send":true}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'count',

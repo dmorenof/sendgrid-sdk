@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs;
  * Enforced TLS Request Response
  * Example: {"require_tls":true,"require_valid_cert":true,"version":1.1}
  */
-final class EnforcedTlsRequestResponse extends \Dmorenof\SdkRuntime\DTO
+final class EnforcedTlsRequestResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'version' => [

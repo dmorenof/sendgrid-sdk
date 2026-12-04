@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Ips\Remaining\Get;
 
-final class RemainingResultsResponse extends \Dmorenof\SdkRuntime\DTO
+final class RemainingResultsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'period',

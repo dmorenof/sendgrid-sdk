@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * deferred
  */
-final class DeferredEvent extends \Dmorenof\SdkRuntime\DTO
+final class DeferredEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'attempt',

@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * recipient-export
  */
-final class RecipientExport extends \Dmorenof\SdkRuntime\DTO
+final class RecipientExport extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created_at',

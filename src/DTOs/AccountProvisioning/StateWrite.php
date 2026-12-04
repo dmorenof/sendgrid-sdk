@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\AccountProvisioning;
  * StateWrite
  * Example: {"state":"activated"}
  */
-final class StateWrite extends \Dmorenof\SdkRuntime\DTO
+final class StateWrite extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'state',

@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\OutboundIp;
 /**
  * Outbound IP Pool metadata
  */
-final class PoolMetadata extends \Dmorenof\SdkRuntime\DTO
+final class PoolMetadata extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'id' => [

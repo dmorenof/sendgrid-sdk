@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Subusers\BySubuserName;
 /**
  * Example: {"disabled":false}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Whether or not this subuser is disabled. `true` means disabled, `false` means enabled.

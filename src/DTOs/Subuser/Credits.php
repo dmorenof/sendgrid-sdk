@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Subuser;
  * Credits of a Subuser
  * Example: {"type":"recurring","reset_frequency":"monthly","remain":99,"total":100,"used":1}
  */
-final class Credits extends \Dmorenof\SdkRuntime\DTO
+final class Credits extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'remain',

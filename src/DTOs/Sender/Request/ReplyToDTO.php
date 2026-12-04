@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Sender\Request;
 
-final class ReplyToDTO extends \Dmorenof\SdkRuntime\DTO
+final class ReplyToDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The email address to which your recipient will reply.

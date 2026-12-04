@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Ip\ProvisioningError;
 /**
  * Error
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'error_id',

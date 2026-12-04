@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Alerts\Get;
 
-final class AlertsResponse extends \Dmorenof\SdkRuntime\DTO
+final class AlertsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created_at',

@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Mail\Send\Post;
 /**
  * Settings to determine how you would like to track the metrics of how your recipients interact with your email. See [**Tracking Settings**](https://docs.sendgrid.com/ui/account-and-settings/tracking) for more information.
  */
-final class TrackingSettingsRequest extends \Dmorenof\SdkRuntime\DTO
+final class TrackingSettingsRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Allows you to track if a recipient clicked a link in your email.

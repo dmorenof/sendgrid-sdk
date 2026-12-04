@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Sender;
  * Sender Request
  * Example: {"nickname":"Example Orders","from":{"email":"orders&#64;example.com","name":"Example Orders"},"reply_to":{"email":"support&#64;example.com","name":"Example Support"},"address":"1234 Fake St.","address_2":"","city":"San Francisco","state":"CA","zip":"94105","country":"United States"}
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The physical address of the Sender.

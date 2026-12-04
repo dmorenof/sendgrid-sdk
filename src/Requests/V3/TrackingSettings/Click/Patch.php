@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\TrackingSettings\Click;
 /**
  * Example: {"enabled":true}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The setting you want to use for click tracking.

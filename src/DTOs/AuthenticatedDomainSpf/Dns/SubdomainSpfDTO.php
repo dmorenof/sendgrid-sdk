@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\AuthenticatedDomainSpf\Dns;
 /**
  * The SPF record for the subdomain used to create this authenticated domain.
  */
-final class SubdomainSpfDTO extends \Dmorenof\SdkRuntime\DTO
+final class SubdomainSpfDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'data',

@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Whitelabel\Domains\ById\Validate\Post\Validat
 /**
  * The SPF record for the authenticated domain.
  */
-final class ResultsSpfResponse extends \Dmorenof\SdkRuntime\DTO
+final class ResultsSpfResponse extends \SDKGenerator\Runtime\DTO
 {
     public ?string $reason;
     /**

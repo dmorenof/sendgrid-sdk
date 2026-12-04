@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Requests\V3\User\Webhooks\Security\Policies\ById\Patch;
 
-final class ByIdSignatureRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByIdSignatureRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $enabled;
 

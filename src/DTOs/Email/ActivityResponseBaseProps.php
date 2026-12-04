@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Email;
 /**
  * Email Activity Response Common Fields
  */
-final class ActivityResponseBaseProps extends \Dmorenof\SdkRuntime\DTO
+final class ActivityResponseBaseProps extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The 'From' email address used to deliver the message. This address should be a verified sender in your Twilio SendGrid account.

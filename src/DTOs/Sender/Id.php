@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Sender;
  * Sender ID
  * Example: {"id":1,"nickname":"My Sender ID","from":{"email":"from&#64;example.com","name":"Example INC"},"reply_to":{"email":"replyto&#64;example.com","name":"Example INC"},"address":"123 Elm St.","address_2":"Apt. 456","city":"Denver","state":"Colorado","zip":"80202","country":"United States","verified":true,"updated_at":1449872165,"created_at":1449872165,"locked":false}
  */
-final class Id extends \Dmorenof\SdkRuntime\DTO
+final class Id extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

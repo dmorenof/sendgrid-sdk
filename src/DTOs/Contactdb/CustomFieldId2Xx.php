@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Contactdb;
 /**
  * ContactDB Custom field schema with ID.
  */
-final class CustomFieldId2Xx extends \Dmorenof\SdkRuntime\DTO
+final class CustomFieldId2Xx extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID of the custom field.

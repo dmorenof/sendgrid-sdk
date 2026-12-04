@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Whitelabel\Links\ById\Validate\Post;
 /**
  * The individual validation results for each of the DNS records associated with this branded link.
  */
-final class ValidationResultsResponse extends \Dmorenof\SdkRuntime\DTO
+final class ValidationResultsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'domain_cname',

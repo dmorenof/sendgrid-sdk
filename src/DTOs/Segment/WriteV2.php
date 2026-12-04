@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Segment;
 /**
  * segment_write
  */
-final class WriteV2 extends \Dmorenof\SdkRuntime\DTO
+final class WriteV2 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

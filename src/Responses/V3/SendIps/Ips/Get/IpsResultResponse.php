@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\SendIps\Ips\Get;
 
-final class IpsResultResponse extends \Dmorenof\SdkRuntime\DTO
+final class IpsResultResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A timestamp representing when the IP address was added to your account.

@@ -8,7 +8,7 @@ namespace SendGridSDK\Responses\V3\Messages\Get;
  * Abbv. Message
  * Example: {"from_email":"from&#64;test.com","msg_id":"abc123","subject":"anim Duis sint veniam","to_email":"test&#64;test.com","status":"processed","opens_count":1,"clicks_count":2,"last_event_time":"2017-10-13T18:56:21Z"}
  */
-final class MessagesMessagesResponse extends \Dmorenof\SdkRuntime\DTO
+final class MessagesMessagesResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'clicks_count',

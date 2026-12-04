@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Verified\Sender;
  * Verified Sender Response Schema
  * Example: {"id":1234,"nickname":"Example Orders","from_email":"orders&#64;example.com","from_name":"Example Orders","reply_to":"orders&#64;example.com","reply_to_name":"Example Orders","address":"1234 Fake St.","address2":"PO Box 1234","state":"CA","city":"San Francisco","country":"USA","zip":"94105","verified":true,"locked":false}
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public string $address;
     public string $address2;

@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Mc\SegmentsError;
 /**
  * Example: {"errors":[{"field":"field_name","message":"error message"}]}
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public \SendGridSDK\Collections\Mc\SegmentsError\Response\ErrorsCollection $errors;
     /**

@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Marketing\FieldDefinitions\ByCustomFieldId;
 /**
  * Example: {"name":"new_custom_field_name"}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

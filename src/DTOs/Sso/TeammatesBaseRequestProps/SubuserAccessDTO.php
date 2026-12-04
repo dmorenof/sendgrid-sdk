@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Sso\TeammatesBaseRequestProps;
 /**
  * An array of Subusers to which the Teammate should have access.
  */
-final class SubuserAccessDTO extends \Dmorenof\SdkRuntime\DTO
+final class SubuserAccessDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

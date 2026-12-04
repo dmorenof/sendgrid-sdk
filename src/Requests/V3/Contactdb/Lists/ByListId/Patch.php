@@ -8,7 +8,7 @@ namespace SendGridSDK\Requests\V3\Contactdb\Lists\ByListId;
  * Update a List request
  * Example: {"name":"newlistname"}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

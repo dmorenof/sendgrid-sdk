@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Contactdb\Status\Get;
 
-final class StatusStatusResponse extends \Dmorenof\SdkRuntime\DTO
+final class StatusStatusResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Valid values are "worker_delay" and "worker_delay_seconds" (the second value appears only if "worker_delay" has a value of "delayed").

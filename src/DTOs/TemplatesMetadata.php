@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * _metadata
  */
-final class TemplatesMetadata extends \Dmorenof\SdkRuntime\DTO
+final class TemplatesMetadata extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'self' => 'self_',

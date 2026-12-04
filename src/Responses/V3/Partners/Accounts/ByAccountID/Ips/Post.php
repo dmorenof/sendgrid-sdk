@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Partners\Accounts\ByAccountID\Ips;
 /**
  * AddAccountIPsResponse
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ips',

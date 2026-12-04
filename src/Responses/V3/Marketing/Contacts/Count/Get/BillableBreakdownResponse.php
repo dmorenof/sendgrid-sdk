@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Marketing\Contacts\Count\Get;
 /**
  * `billable_breakdown` will only appear to the parent user in an account with subusers.
  */
-final class BillableBreakdownResponse extends \Dmorenof\SdkRuntime\DTO
+final class BillableBreakdownResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'breakdown' => [

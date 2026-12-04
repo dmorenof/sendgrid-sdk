@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Templates;
 /**
  * Example: {"name":"example_name","generation":"dynamic"}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

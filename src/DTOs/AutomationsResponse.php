@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * AutomationsResponse
  */
-final class AutomationsResponse extends \Dmorenof\SdkRuntime\DTO
+final class AutomationsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'results',

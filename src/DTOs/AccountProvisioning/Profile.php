@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\AccountProvisioning;
  * Profile
  * Example: {"first_name":"Sender","last_name":"Wiz","company_name":"Example Co","company_website":"https://example.com","email":"mail&#64;example.com","timezone":"Asia/Tokyo"}
  */
-final class Profile extends \Dmorenof\SdkRuntime\DTO
+final class Profile extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Company name of the account holder

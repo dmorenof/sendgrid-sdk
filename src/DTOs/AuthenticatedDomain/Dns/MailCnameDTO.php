@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\AuthenticatedDomain\Dns;
 /**
  * The CNAME for your sending domain that points to sendgrid.net.
  */
-final class MailCnameDTO extends \Dmorenof\SdkRuntime\DTO
+final class MailCnameDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'data',

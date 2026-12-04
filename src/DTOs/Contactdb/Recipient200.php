@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Contactdb;
 /**
  * ContactDB: Recipient
  */
-final class Recipient200 extends \Dmorenof\SdkRuntime\DTO
+final class Recipient200 extends \SDKGenerator\Runtime\DTO
 {
     public \SendGridSDK\Collections\Contactdb\Recipient200\RecipientsCollection $recipients;
 }

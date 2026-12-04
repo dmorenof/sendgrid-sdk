@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * metrics
  */
-final class Metrics extends \Dmorenof\SdkRuntime\DTO
+final class Metrics extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'bounce_drops',

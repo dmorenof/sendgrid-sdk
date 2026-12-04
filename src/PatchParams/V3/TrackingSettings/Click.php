@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\PatchParams\V3\TrackingSettings;
 
-final class Click extends \Dmorenof\SdkRuntime\DTO
+final class Click extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

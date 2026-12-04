@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\PostParams\V3\User\Webhooks\Security;
 
-final class Policies extends \Dmorenof\SdkRuntime\DTO
+final class Policies extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

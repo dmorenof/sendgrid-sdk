@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Teammates\ByUsername;
 /**
  * Example: {"scopes":["user.profile.read","user.profile.edit"],"is_admin":false}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'is_admin',

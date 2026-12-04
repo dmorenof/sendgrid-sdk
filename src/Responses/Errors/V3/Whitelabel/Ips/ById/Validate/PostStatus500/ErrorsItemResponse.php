@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\Errors\V3\Whitelabel\Ips\ById\Validate\PostStatus500;
 
-final class ErrorsItemResponse extends \Dmorenof\SdkRuntime\DTO
+final class ErrorsItemResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',

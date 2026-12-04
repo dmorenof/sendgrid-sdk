@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\PostParams\V3\Marketing\Senders\ById;
 
-final class ResendVerification extends \Dmorenof\SdkRuntime\DTO
+final class ResendVerification extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Teammates\ByTeammateName\SubuserAccess\Get\Metadata;
 
-final class NextParamsResponse extends \Dmorenof\SdkRuntime\DTO
+final class NextParamsResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The `after_subuser_id` property represents the last processed Subuser. If the `after_subuser_id` property is `null`, there are no more entries available.

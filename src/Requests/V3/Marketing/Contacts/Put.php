@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Requests\V3\Marketing\Contacts;
 
-final class Put extends \Dmorenof\SdkRuntime\DTO
+final class Put extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'contacts',
@@ -34,7 +34,7 @@ final class Put extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'contacts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contacts = new \SendGridSDK\Collections\V3\Marketing\Contacts\Put\ContactsContactsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SendGridSDK\DTOs\Contact\Request::class)) : parent::assignMember($name, $value),
+            'contacts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contacts = new \SendGridSDK\Collections\V3\Marketing\Contacts\Put\ContactsContactsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendGridSDK\DTOs\Contact\Request::class)) : parent::assignMember($name, $value),
             'list_ids' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->list_ids = new \SendGridSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

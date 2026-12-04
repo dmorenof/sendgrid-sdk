@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * SinglesendsResponse
  */
-final class SinglesendsResponse extends \Dmorenof\SdkRuntime\DTO
+final class SinglesendsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         '_metadata',

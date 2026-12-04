@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\User\Email;
 /**
  * Example: {"email":"example&#64;example.com"}
  */
-final class Put extends \Dmorenof\SdkRuntime\DTO
+final class Put extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The new email address that you would like to use for your account.

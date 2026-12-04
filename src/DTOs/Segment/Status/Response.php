@@ -9,7 +9,7 @@ namespace SendGridSDK\DTOs\Segment\Status;
  *
  * Segment status indicates whether the segment's contacts will be updated periodically
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'query_validation',

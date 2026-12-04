@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Validations\Email\Post\Result\Checks;
 /**
  * Checks on the local part of the email address.
  */
-final class LocalPartResponse extends \Dmorenof\SdkRuntime\DTO
+final class LocalPartResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'is_suspected_role_address',

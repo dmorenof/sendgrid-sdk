@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Marketing\Test\SendEmail;
 /**
  * Example: {"template_id":"f8f77db8-b9fa-4b3c-9ee8-de3d582016b8","version_id_override":"7734f757-8eb8-4d22-b7f0-779a72f32986","sender_id":6060664,"custom_unsubscribe_url":"https://example.com/unsubscribe","suppression_group_id":21865513,"emails":["janedoe&#64;example.com","tiramisu&#64;example.com","bundt&#64;example.com"]}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'emails',

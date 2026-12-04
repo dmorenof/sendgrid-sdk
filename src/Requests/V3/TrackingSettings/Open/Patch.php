@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\TrackingSettings\Open;
 /**
  * Example: {"enabled":true}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The new status that you want to set for open tracking.

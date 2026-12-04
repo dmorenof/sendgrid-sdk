@@ -7,6 +7,6 @@ namespace SendGridSDK\DTOs\Email\ValidationError\Response\ErrorsItem;
 /**
  * Helper text or docs for troubleshooting.
  */
-final class HelpDTO extends \Dmorenof\SdkRuntime\DTO
+final class HelpDTO extends \SDKGenerator\Runtime\DTO
 {
 }

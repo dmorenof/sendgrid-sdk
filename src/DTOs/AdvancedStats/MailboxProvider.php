@@ -9,7 +9,7 @@ namespace SendGridSDK\DTOs\AdvancedStats;
  *
  * The individual events and their stats.
  */
-final class MailboxProvider extends \Dmorenof\SdkRuntime\DTO
+final class MailboxProvider extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The number of emails that were not allowed to be delivered by ISPs.

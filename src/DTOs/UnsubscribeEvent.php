@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * unsubscribe
  */
-final class UnsubscribeEvent extends \Dmorenof\SdkRuntime\DTO
+final class UnsubscribeEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'date',

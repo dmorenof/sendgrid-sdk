@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DeleteParams\V3\Asm\Groups;
 
-final class ByGroupId extends \Dmorenof\SdkRuntime\DTO
+final class ByGroupId extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

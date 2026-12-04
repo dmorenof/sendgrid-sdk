@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\GetValidationsEmailJobs200Response;
 
-final class ResultDTO extends \Dmorenof\SdkRuntime\DTO
+final class ResultDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ISO8601 timestamp when the Job was finished.

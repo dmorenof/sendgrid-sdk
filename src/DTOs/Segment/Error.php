@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Segment;
 /**
  * error
  */
-final class Error extends \Dmorenof\SdkRuntime\DTO
+final class Error extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'error',

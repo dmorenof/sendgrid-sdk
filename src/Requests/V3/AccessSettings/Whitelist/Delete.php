@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\AccessSettings\Whitelist;
 /**
  * Example: {"ids":[1,2,3]}
  */
-final class Delete extends \Dmorenof\SdkRuntime\DTO
+final class Delete extends \SDKGenerator\Runtime\DTO
 {
     /**
      * An array of the IDs of the IP address that you want to remove from your allow list.

@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Mail\Send\Post\MailSettings;
 /**
  * Inserts a custom footer at the bottom of the text and HTML bodies of your messages. Use the `html` and `text` properties to include the content of the footers to be inserted.
  */
-final class SettingsFooterRequest extends \Dmorenof\SdkRuntime\DTO
+final class SettingsFooterRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates if this setting is enabled.

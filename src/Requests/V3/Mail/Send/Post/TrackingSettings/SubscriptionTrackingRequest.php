@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Mail\Send\Post\TrackingSettings;
 /**
  * Allows you to insert a subscription management link at the bottom of the text and HTML bodies of your email. If you would like to specify the location of the link within your email, you may use the `substitution_tag` property.
  */
-final class SubscriptionTrackingRequest extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionTrackingRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates if this setting is enabled.

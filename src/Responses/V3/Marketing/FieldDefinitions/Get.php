@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Marketing\FieldDefinitions;
 
-final class Get extends \Dmorenof\SdkRuntime\DTO
+final class Get extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'custom_fields',
@@ -24,7 +24,7 @@ final class Get extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             '_metadata' => $value instanceof \stdClass ? $this->_metadata = new \SendGridSDK\DTOs\Mc\CustomFieldsMetadata($value) : parent::assignMember($name, $value),
-            'custom_fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->custom_fields = new \SendGridSDK\Collections\V3\Marketing\FieldDefinitions\Get\CustomFieldsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SendGridSDK\DTOs\Custom\FieldDefinitions\Response::class)) : parent::assignMember($name, $value),
+            'custom_fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->custom_fields = new \SendGridSDK\Collections\V3\Marketing\FieldDefinitions\Get\CustomFieldsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendGridSDK\DTOs\Custom\FieldDefinitions\Response::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * group_resubscribe
  */
-final class GroupResubscribeEvent extends \Dmorenof\SdkRuntime\DTO
+final class GroupResubscribeEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'email',

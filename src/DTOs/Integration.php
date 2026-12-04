@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs;
 
-final class Integration extends \Dmorenof\SdkRuntime\DTO
+final class Integration extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The third-party application you would like to forward your events to.

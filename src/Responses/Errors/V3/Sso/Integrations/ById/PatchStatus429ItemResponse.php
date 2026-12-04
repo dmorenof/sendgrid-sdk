@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\Errors\V3\Sso\Integrations\ById;
 
-final class PatchStatus429ItemResponse extends \Dmorenof\SdkRuntime\DTO
+final class PatchStatus429ItemResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $error_id;
     public ?string $field;

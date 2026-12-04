@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Asm\Suppressions\GlobalResource\ByEmail;
 /**
  * Retrieve a Global Suppression response
  */
-final class Get extends \Dmorenof\SdkRuntime\DTO
+final class Get extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'recipient_email',

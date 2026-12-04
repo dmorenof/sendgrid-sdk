@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\GetParams\V3\Contactdb\Segments\BySegmentId;
 
-final class Recipients extends \Dmorenof\SdkRuntime\DTO
+final class Recipients extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

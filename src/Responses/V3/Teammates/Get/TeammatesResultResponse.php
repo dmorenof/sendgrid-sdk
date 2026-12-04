@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Teammates\Get;
 
-final class TeammatesResultResponse extends \Dmorenof\SdkRuntime\DTO
+final class TeammatesResultResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * (optional) Teammate's address

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\SendIps\Ips\ByIp\Get;
 
-final class ByIpPoolsResponse extends \Dmorenof\SdkRuntime\DTO
+final class ByIpPoolsResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID of the IP Pool.

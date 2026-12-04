@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Whitelabel\Domains\ByDomainId\Patch;
 
-final class DomainsByDomainIdResponse extends \Dmorenof\SdkRuntime\DTO
+final class DomainsByDomainIdResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'automatic_security',

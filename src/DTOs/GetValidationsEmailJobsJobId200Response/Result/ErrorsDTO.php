@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\GetValidationsEmailJobsJobId200Response\Result;
 
-final class ErrorsDTO extends \Dmorenof\SdkRuntime\DTO
+final class ErrorsDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Description of the error encountered during execution of the Bulk Email Address Validation Job.

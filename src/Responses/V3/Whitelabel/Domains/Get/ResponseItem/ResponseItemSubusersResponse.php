@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Whitelabel\Domains\Get\ResponseItem;
 
-final class ResponseItemSubusersResponse extends \Dmorenof\SdkRuntime\DTO
+final class ResponseItemSubusersResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID of the subuser that this authenticated domain will be associated with.

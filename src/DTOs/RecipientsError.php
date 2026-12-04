@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs;
  * error
  * Example: {"field":"field_name","message":"error message"}
  */
-final class RecipientsError extends \Dmorenof\SdkRuntime\DTO
+final class RecipientsError extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',

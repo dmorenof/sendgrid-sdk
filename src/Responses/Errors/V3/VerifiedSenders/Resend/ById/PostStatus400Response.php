@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\Errors\V3\VerifiedSenders\Resend\ById;
 
-final class PostStatus400Response extends \Dmorenof\SdkRuntime\DTO
+final class PostStatus400Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'errors',

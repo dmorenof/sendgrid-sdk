@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\EventWebhook;
 
-final class DateResponseProps extends \Dmorenof\SdkRuntime\DTO
+final class DateResponseProps extends \SDKGenerator\Runtime\DTO
 {
     /**
      * An ISO 8601 timestamp in UTC timezone when the Event Webhook was created. If a Webhook's `created_date` is `null`, it is a [legacy Event Webook](https://www.twilio.com/en-us/changelog/event-webhooks), which means it is your oldest Webhook.

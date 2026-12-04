@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Link;
 /**
  * link tracking metadata
  */
-final class TrackingMetadata extends \Dmorenof\SdkRuntime\DTO
+final class TrackingMetadata extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'self' => 'self_',

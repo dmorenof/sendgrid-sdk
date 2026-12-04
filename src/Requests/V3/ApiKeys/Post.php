@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\ApiKeys;
 /**
  * Example: {"name":"My API Key","scopes":["mail.send","alerts.create","alerts.read"]}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

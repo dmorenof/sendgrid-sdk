@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Requests\V3\Mail\Send;
 
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'from',
@@ -130,7 +130,7 @@ final class Post extends \Dmorenof\SdkRuntime\DTO
             'from' => $value instanceof \stdClass ? $this->from = new \SendGridSDK\DTOs\Mail\From($value) : parent::assignMember($name, $value),
             'ip_pool_name' => is_string($value) ? $this->ip_pool_name = $value : parent::assignMember($name, $value),
             'reply_to' => $value instanceof \stdClass ? $this->reply_to = new \SendGridSDK\DTOs\Mail\To($value) : parent::assignMember($name, $value),
-            'reply_to_list' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->reply_to_list = new \SendGridSDK\Collections\V3\Mail\Send\Post\ToListCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SendGridSDK\DTOs\Mail\To::class)) : parent::assignMember($name, $value),
+            'reply_to_list' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->reply_to_list = new \SendGridSDK\Collections\V3\Mail\Send\Post\ToListCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendGridSDK\DTOs\Mail\To::class)) : parent::assignMember($name, $value),
             'send_at' => is_int($value) ? $this->send_at = $value : parent::assignMember($name, $value),
             'subject' => is_string($value) ? $this->subject = $value : parent::assignMember($name, $value),
             'template_id' => is_string($value) ? $this->template_id = $value : parent::assignMember($name, $value),

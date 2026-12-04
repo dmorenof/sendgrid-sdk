@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Teammates;
 /**
  * Example: {"email":"teammate1&#64;example.com","scopes":["user.profile.read","user.profile.update"],"is_admin":false}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'email',

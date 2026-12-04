@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\User\Webhooks\Security\Policies\Get\PoliciesItem;
 
-final class PoliciesItemSignatureResponse extends \Dmorenof\SdkRuntime\DTO
+final class PoliciesItemSignatureResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $public_key;
 

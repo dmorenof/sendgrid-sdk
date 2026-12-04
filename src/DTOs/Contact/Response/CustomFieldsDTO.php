@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Contact\Response;
 /**
  * The user may choose to create up to 120 custom fields or none at all. This is not a reserved field.
  */
-final class CustomFieldsDTO extends \Dmorenof\SdkRuntime\DTO
+final class CustomFieldsDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array MODEL_VALIDATION = [
         'minProperties' => 0,

@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Whitelabel\Links;
 /**
  * Example: {"domain":"example.com","subdomain":"mail","default":true}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'domain',

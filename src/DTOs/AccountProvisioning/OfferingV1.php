@@ -10,7 +10,7 @@ namespace SendGridSDK\DTOs\AccountProvisioning;
  * An offering is a package (email infrastructure) or add-on (marketing campaigns, dedicated IP addresses, EASE) that an account can acquire. Each offering has a list of entitlements that indicate the benefits the account receives from the acquisition.
  * Example: {"name":"org.ei.free.v1","type":"package","quantity":1}
  */
-final class OfferingV1 extends \Dmorenof\SdkRuntime\DTO
+final class OfferingV1 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

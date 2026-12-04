@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Sso;
 
-final class TeammatesBaseResponseProps extends \Dmorenof\SdkRuntime\DTO
+final class TeammatesBaseResponseProps extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Teammate's email address. This email address also functions as the Teammate's username and must match the address assigned to the user in your IdP. This address cannot be changed after the Teammate is created.

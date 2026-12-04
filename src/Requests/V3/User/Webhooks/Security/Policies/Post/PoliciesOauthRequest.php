@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Requests\V3\User\Webhooks\Security\Policies\Post;
 
-final class PoliciesOauthRequest extends \Dmorenof\SdkRuntime\DTO
+final class PoliciesOauthRequest extends \SDKGenerator\Runtime\DTO
 {
     public string $client_id;
     public string $client_secret;

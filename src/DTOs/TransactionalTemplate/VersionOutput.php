@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\TransactionalTemplate;
 /**
  * Transactional Templates: Version Output
  */
-final class VersionOutput extends \Dmorenof\SdkRuntime\DTO
+final class VersionOutput extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',
@@ -99,7 +99,7 @@ final class VersionOutput extends \Dmorenof\SdkRuntime\DTO
             'test_data' => is_string($value) ? $this->test_data = $value : parent::assignMember($name, $value),
             'thumbnail_url' => is_string($value) ? $this->thumbnail_url = $value : parent::assignMember($name, $value),
             'updated_at' => is_string($value) ? $this->updated_at = $value : parent::assignMember($name, $value),
-            'warnings' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->warnings = new \SendGridSDK\Collections\TransactionalTemplate\VersionOutput\WarningsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SendGridSDK\DTOs\TransactionalTemplate\Warning::class)) : parent::assignMember($name, $value),
+            'warnings' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->warnings = new \SendGridSDK\Collections\TransactionalTemplate\VersionOutput\WarningsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendGridSDK\DTOs\TransactionalTemplate\Warning::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

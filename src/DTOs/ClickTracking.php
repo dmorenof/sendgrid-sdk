@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs;
  * Settings: Click Tracking
  * Example: {"enable_text":false,"enabled":false}
  */
-final class ClickTracking extends \Dmorenof\SdkRuntime\DTO
+final class ClickTracking extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enable_text',

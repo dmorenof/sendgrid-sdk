@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\PutValidationsEmailJobs200Response;
 
-final class UploadHeadersDTO extends \Dmorenof\SdkRuntime\DTO
+final class UploadHeadersDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The name of the header that must be included in the upload request.

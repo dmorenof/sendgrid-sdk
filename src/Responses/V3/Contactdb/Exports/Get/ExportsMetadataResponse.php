@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Contactdb\Exports\Get;
 
-final class ExportsMetadataResponse extends \Dmorenof\SdkRuntime\DTO
+final class ExportsMetadataResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'self' => 'self_',

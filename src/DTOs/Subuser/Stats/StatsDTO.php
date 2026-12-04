@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Subuser\Stats;
 
-final class StatsDTO extends \Dmorenof\SdkRuntime\DTO
+final class StatsDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The first name of the subuser.

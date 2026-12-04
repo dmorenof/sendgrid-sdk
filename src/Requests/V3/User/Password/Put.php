@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\User\Password;
 /**
  * Example: {"new_password":"new_password","old_password":"old_password"}
  */
-final class Put extends \Dmorenof\SdkRuntime\DTO
+final class Put extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'new_password',

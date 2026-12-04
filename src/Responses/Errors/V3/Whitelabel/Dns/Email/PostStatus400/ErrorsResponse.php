@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\Errors\V3\Whitelabel\Dns\Email\PostStatus400;
 
-final class ErrorsResponse extends \Dmorenof\SdkRuntime\DTO
+final class ErrorsResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $error;
     public string $field;

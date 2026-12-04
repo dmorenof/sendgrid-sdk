@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\ApiKeys\ByApiKeyId;
 /**
  * Example: {"name":"A New Hope"}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

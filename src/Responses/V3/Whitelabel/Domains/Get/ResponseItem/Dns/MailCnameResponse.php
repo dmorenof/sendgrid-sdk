@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Whitelabel\Domains\Get\ResponseItem\Dns;
 /**
  * The CNAME for your sending domain that points to sendgrid.net.
  */
-final class MailCnameResponse extends \Dmorenof\SdkRuntime\DTO
+final class MailCnameResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'data',

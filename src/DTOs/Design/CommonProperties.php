@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Design;
 /**
  * Design Common Fields
  */
-final class CommonProperties extends \Dmorenof\SdkRuntime\DTO
+final class CommonProperties extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'categories' => [

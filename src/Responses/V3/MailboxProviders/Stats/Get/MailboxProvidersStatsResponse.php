@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\MailboxProviders\Stats\Get;
 
-final class MailboxProvidersStatsResponse extends \Dmorenof\SdkRuntime\DTO
+final class MailboxProvidersStatsResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The date that the statistics were gathered.

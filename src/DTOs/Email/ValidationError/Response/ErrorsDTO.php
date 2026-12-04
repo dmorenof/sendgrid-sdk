@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Email\ValidationError\Response;
 
-final class ErrorsDTO extends \Dmorenof\SdkRuntime\DTO
+final class ErrorsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',

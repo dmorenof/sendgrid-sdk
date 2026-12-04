@@ -7,6 +7,6 @@ namespace SendGridSDK\Responses\V3\Marketing\Contacts\Delete;
 /**
  * The deletion job ID.
  */
-final class JobIdResponse extends \Dmorenof\SdkRuntime\DTO
+final class JobIdResponse extends \SDKGenerator\Runtime\DTO
 {
 }

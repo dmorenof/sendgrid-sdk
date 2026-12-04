@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Marketing\Contacts\Exports\Get\ResultItem;
 
-final class ResultItemMetadataResponse extends \Dmorenof\SdkRuntime\DTO
+final class ResultItemMetadataResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'self' => 'self_',

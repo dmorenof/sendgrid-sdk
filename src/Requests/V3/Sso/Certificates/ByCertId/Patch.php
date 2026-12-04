@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Sso\Certificates\ByCertId;
 /**
  * Example: {"public_certificate":"<your x509 certificate>","enabled":false,"intergration_id":"b0b98502-9408-4b24-9e3d-31ed7cb15312"}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates whether or not the certificate is enabled.

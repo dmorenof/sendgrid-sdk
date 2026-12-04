@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Sso;
  * Single Sign-On Certificate Body
  * Example: {"public_certificate":"<your x509 certificate>","id":66138975,"not_before":1621289880,"not_after":1621289880,"intergration_id":"b0b98502-9408-4b24-9e3d-31ed7cb15312"}
  */
-final class CertificateBody extends \Dmorenof\SdkRuntime\DTO
+final class CertificateBody extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A unique ID assigned to the certificate by SendGrid.

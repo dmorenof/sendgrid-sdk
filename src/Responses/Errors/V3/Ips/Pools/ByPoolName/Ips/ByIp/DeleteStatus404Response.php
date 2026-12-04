@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\Errors\V3\Ips\Pools\ByPoolName\Ips\ByIp;
 
-final class DeleteStatus404Response extends \Dmorenof\SdkRuntime\DTO
+final class DeleteStatus404Response extends \SDKGenerator\Runtime\DTO
 {
     /**
      * An error explaining why the IP address could not be removed from the IP pool.

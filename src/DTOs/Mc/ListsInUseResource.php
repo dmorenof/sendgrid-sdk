@@ -9,7 +9,7 @@ namespace SendGridSDK\DTOs\Mc;
  *
  * A kind of resource that is using a list, and so is blocking its deletion.
  */
-final class ListsInUseResource extends \Dmorenof\SdkRuntime\DTO
+final class ListsInUseResource extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ids',

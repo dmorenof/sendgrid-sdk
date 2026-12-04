@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Mail;
  * Mail Settings: Template
  * Example: {"enabled":false,"html_content":"<p><% body %>Example</p>\n"}
  */
-final class SettingsTemplate200 extends \Dmorenof\SdkRuntime\DTO
+final class SettingsTemplate200 extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates if the legacy email template setting is enabled.

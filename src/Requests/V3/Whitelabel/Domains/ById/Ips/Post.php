@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Whitelabel\Domains\ById\Ips;
 /**
  * Example: {"ip":"192.168.0.1"}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ip',

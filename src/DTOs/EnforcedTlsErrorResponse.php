@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * Example: {"errors":[{"field":"field_name","message":"error message"}]}
  */
-final class EnforcedTlsErrorResponse extends \Dmorenof\SdkRuntime\DTO
+final class EnforcedTlsErrorResponse extends \SDKGenerator\Runtime\DTO
 {
     public \SendGridSDK\Collections\EnforcedTlsErrorResponse\ErrorsCollection $errors;
     /**

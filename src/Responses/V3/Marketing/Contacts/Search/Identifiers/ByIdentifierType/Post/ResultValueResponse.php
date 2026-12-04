@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Marketing\Contacts\Search\Identifiers\ByIdent
 /**
  * An identifiers value matching a searched identifier in your contacts. For example, if you use the email identifier type, the email address will be returned.
  */
-final class ResultValueResponse extends \Dmorenof\SdkRuntime\DTO
+final class ResultValueResponse extends \SDKGenerator\Runtime\DTO
 {
     public \SendGridSDK\DTOs\Contact\Details3 $contact;
     public string $error;

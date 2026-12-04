@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\RecipientsDataErasure;
 /**
  * Error
  */
-final class ErrorV1 extends \Dmorenof\SdkRuntime\DTO
+final class ErrorV1 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'field',

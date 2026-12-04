@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\PatchParams\V3\Teammates;
 
-final class ByUsername extends \Dmorenof\SdkRuntime\DTO
+final class ByUsername extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

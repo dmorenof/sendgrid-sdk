@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\EventWebhook;
 
-final class BaseResponseProps extends \Dmorenof\SdkRuntime\DTO
+final class BaseResponseProps extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates if the webhook is configured to send account status change events related to compliance action taken by SendGrid.

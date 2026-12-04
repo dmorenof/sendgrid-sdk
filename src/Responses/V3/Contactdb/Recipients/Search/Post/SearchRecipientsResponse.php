@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Contactdb\Recipients\Search\Post;
 
-final class SearchRecipientsResponse extends \Dmorenof\SdkRuntime\DTO
+final class SearchRecipientsResponse extends \SDKGenerator\Runtime\DTO
 {
     public int $created_at;
     public \SendGridSDK\Collections\V3\Contactdb\Recipients\Search\Post\RecipientsItem\CustomFieldsCollection $custom_fields;

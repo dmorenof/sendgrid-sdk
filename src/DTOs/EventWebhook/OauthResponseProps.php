@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\EventWebhook;
 
-final class OauthResponseProps extends \Dmorenof\SdkRuntime\DTO
+final class OauthResponseProps extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The OAuth client ID SendGrid sends to your OAuth server or service provider to generate an OAuth access token.

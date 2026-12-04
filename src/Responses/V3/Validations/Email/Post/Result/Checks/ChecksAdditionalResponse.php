@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Validations\Email\Post\Result\Checks;
 /**
  * Additional checks on the email address.
  */
-final class ChecksAdditionalResponse extends \Dmorenof\SdkRuntime\DTO
+final class ChecksAdditionalResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'has_known_bounces',

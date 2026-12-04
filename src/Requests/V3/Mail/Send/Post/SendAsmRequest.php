@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Mail\Send\Post;
 /**
  * An object allowing you to specify how to handle unsubscribes. With SendGrid, an unsubscribe is the action an email recipient takes when they opt-out of receiving your messages. A suppression is the action you take as a sender to filter or suppress an unsubscribed address from your email send. From the perspective of the recipient, your suppression is the result of their unsubscribe. See [**Suppression Groups**](https://www.twilio.com/docs/sendgrid/api-reference/suppressions-unsubscribe-groups/create-a-new-suppression-group) for more information.
  */
-final class SendAsmRequest extends \Dmorenof\SdkRuntime\DTO
+final class SendAsmRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'group_id',

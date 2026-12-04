@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Contactdb;
 /**
  * ContactDB: Segments: Conditions
  */
-final class SegmentsConditions extends \Dmorenof\SdkRuntime\DTO
+final class SegmentsConditions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'field',

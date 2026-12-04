@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\PostParams\V3\AccessSettings;
 
-final class Whitelist extends \Dmorenof\SdkRuntime\DTO
+final class Whitelist extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Mc;
 /**
  * metadata
  */
-final class ContactsMetadata extends \Dmorenof\SdkRuntime\DTO
+final class ContactsMetadata extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'self' => 'self_',

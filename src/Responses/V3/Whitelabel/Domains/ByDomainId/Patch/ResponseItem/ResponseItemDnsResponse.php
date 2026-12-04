@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Whitelabel\Domains\ByDomainId\Patch\ResponseI
 /**
  * The DNS records used to authenticate the sending domain.
  */
-final class ResponseItemDnsResponse extends \Dmorenof\SdkRuntime\DTO
+final class ResponseItemDnsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'dkim1',

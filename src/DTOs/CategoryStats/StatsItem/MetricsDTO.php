@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\CategoryStats\StatsItem;
 
-final class MetricsDTO extends \Dmorenof\SdkRuntime\DTO
+final class MetricsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'blocks',

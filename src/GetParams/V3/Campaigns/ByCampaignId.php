@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\GetParams\V3\Campaigns;
 
-final class ByCampaignId extends \Dmorenof\SdkRuntime\DTO
+final class ByCampaignId extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

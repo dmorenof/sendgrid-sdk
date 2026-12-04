@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\User\Username;
 /**
  * Example: {"username":"test_username"}
  */
-final class Put extends \Dmorenof\SdkRuntime\DTO
+final class Put extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The new username you would like to use for your account.

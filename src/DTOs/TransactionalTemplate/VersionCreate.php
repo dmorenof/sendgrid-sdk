@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\TransactionalTemplate;
  * Transactional Templates: Version Create
  * Example: {"template_id":"Excepteur Ut qui","active":1,"name":"pariatur non incididunt commodo","html_content":"dolor","generate_plain_content":false,"subject":"aliquip nulla Ut","editor":"design","plain_content":"labore dolore"}
  */
-final class VersionCreate extends \Dmorenof\SdkRuntime\DTO
+final class VersionCreate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

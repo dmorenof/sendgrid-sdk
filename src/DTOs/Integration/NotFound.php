@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Integration;
 
-final class NotFound extends \Dmorenof\SdkRuntime\DTO
+final class NotFound extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The error message tells you the cause of failure.

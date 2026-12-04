@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Subusers\BySubuserName\WebsiteAccess;
 /**
  * Example: {"disabled":true}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Whether or not to disable website access to the Subuser. `true` means disabled, `false` means enabled.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Singlesend\Request;
 
-final class SendToDTO extends \Dmorenof\SdkRuntime\DTO
+final class SendToDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'list_ids' => [

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\VerifiedSenders\Domains\Get;
 
-final class DomainsResultsResponse extends \Dmorenof\SdkRuntime\DTO
+final class DomainsResultsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'hard_failures',

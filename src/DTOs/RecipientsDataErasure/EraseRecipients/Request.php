@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\RecipientsDataErasure\EraseRecipients;
  * EmailAddress
  * Example: {"email_addresses":["user1&#64;example.com","user2&#64;example.com"]}
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'email_addresses',

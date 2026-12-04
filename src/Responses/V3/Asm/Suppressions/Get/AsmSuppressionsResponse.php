@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Asm\Suppressions\Get;
 
-final class AsmSuppressionsResponse extends \Dmorenof\SdkRuntime\DTO
+final class AsmSuppressionsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created_at',

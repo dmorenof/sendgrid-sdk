@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Marketing\Singlesends\ById\Schedule;
 /**
  * Example: {"send_at":"3752-01-28T23:21:52.575Z"}
  */
-final class Put extends \Dmorenof\SdkRuntime\DTO
+final class Put extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'send_at',

@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Templates\ByTemplateId;
 /**
  * Example: {"name":"example_name"}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'name' => [

@@ -8,7 +8,7 @@ namespace SendGridSDK\Requests\V3\Contactdb\Lists;
  * Create a List request
  * Example: {"name":"your list name"}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

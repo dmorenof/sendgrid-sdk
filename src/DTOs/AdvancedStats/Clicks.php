@@ -9,7 +9,7 @@ namespace SendGridSDK\DTOs\AdvancedStats;
  *
  * The individual events and their stats.
  */
-final class Clicks extends \Dmorenof\SdkRuntime\DTO
+final class Clicks extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The number of links that were clicked in your emails.

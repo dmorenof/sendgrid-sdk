@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\SendIps\Pools\ByPoolid\Get;
 
-final class ByRegionResponse extends \Dmorenof\SdkRuntime\DTO
+final class ByRegionResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The number of IP addresses in the pool that are assigned to the region specified in the `region` property for this count.

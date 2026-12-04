@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Whitelabel\Links\ById\Validate\Post\Validatio
 /**
  * The DNS record generated for the sending domain used for this branded link.
  */
-final class DomainCnameResponse extends \Dmorenof\SdkRuntime\DTO
+final class DomainCnameResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'reason',

@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Mail;
  * Mail Settings: Forward Spam
  * Example: {"email":"","enabled":true}
  */
-final class SettingsForwardSpam extends \Dmorenof\SdkRuntime\DTO
+final class SettingsForwardSpam extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The email address where you would like the spam reports to be forwarded.

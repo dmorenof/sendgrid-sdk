@@ -8,7 +8,7 @@ namespace SendGridSDK\Requests\V3\Campaigns\ByCampaignId\Schedules;
  * Update a Scheduled Campaign request
  * Example: {"send_at":1489451436}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'send_at',

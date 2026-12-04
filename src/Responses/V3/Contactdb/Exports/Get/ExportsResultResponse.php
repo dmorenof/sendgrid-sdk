@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Contactdb\Exports\Get;
 
-final class ExportsResultResponse extends \Dmorenof\SdkRuntime\DTO
+final class ExportsResultResponse extends \SDKGenerator\Runtime\DTO
 {
     public \SendGridSDK\Responses\V3\Contactdb\Exports\Get\ResultItem\ResultItemMetadataResponse $_metadata;
     /**

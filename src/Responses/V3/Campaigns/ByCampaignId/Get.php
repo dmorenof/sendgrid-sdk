@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Campaigns\ByCampaignId;
 
-final class Get extends \Dmorenof\SdkRuntime\DTO
+final class Get extends \SDKGenerator\Runtime\DTO
 {
     public \SendGridSDK\Collections\StringCollection $categories;
     public string $custom_unsubscribe_url;

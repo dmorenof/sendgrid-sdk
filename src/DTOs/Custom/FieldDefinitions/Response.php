@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Custom\FieldDefinitions;
  * custom_field_definitions_response
  * Example: {"id":"a1_D","name":"custom_field_name","field_type":"Date"}
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'field_type',

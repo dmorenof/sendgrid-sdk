@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Marketing\Lists\ById;
 /**
  * Example: {"name":"updated-list-name"}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Your name for your list.

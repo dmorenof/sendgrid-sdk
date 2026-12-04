@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Api\KeyScopes;
  * API Key Name, ID, and Scopes
  * Example: {"api_key_id":"qfTQ6KG0QBiwWdJ0-pCLCA","name":"Mail Send","scopes":["mail.send","mail.batch.create","mail.batch.read","mail.batch.update","mail.batch.delete","user.scheduled_sends.create","user.scheduled_sends.read","user.scheduled_sends.update","user.scheduled_sends.delete","sender_verification_eligible","sender_verification_legacy","2fa_required"]}
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID of your API Key.

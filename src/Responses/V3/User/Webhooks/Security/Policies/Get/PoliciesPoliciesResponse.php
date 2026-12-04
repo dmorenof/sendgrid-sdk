@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\User\Webhooks\Security\Policies\Get;
 
-final class PoliciesPoliciesResponse extends \Dmorenof\SdkRuntime\DTO
+final class PoliciesPoliciesResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $id;
     public string $name;

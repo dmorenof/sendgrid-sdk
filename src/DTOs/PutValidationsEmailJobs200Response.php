@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * Update Email Validations Jobs 200 Response
  */
-final class PutValidationsEmailJobs200Response extends \Dmorenof\SdkRuntime\DTO
+final class PutValidationsEmailJobs200Response extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The unique ID of the Bulk Email Address Validation Job.

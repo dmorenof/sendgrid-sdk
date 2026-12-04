@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DeleteParams\V3\Marketing\Lists\ById;
 
-final class Contacts extends \Dmorenof\SdkRuntime\DTO
+final class Contacts extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'contact_ids',

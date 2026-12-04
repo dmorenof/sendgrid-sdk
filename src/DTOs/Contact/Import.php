@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Contact;
 /**
  * contact-import
  */
-final class Import extends \Dmorenof\SdkRuntime\DTO
+final class Import extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ISO8601 timestamp when the job was finished.

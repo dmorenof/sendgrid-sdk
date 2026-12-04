@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * received
  */
-final class ReceivedEvent extends \Dmorenof\SdkRuntime\DTO
+final class ReceivedEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'client_ip',

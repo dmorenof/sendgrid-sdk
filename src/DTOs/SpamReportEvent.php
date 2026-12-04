@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * spamreport
  */
-final class SpamReportEvent extends \Dmorenof\SdkRuntime\DTO
+final class SpamReportEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'email',

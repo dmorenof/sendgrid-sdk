@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Subusers;
 /**
  * Example: {"username":"John&#64;example.com","email":"John&#64;example.com","password":"johns_password","ips":["1.1.1.1","2.2.2.2"],"region":"global","include_region":true}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'email',

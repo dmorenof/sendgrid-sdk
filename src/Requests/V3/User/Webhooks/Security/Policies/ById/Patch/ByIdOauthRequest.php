@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Requests\V3\User\Webhooks\Security\Policies\ById\Patch;
 
-final class ByIdOauthRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByIdOauthRequest extends \SDKGenerator\Runtime\DTO
 {
     public string $client_id;
     public string $client_secret;

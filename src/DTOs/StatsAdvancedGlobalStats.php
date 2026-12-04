@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * Stats: Advanced Global Stats
  */
-final class StatsAdvancedGlobalStats extends \Dmorenof\SdkRuntime\DTO
+final class StatsAdvancedGlobalStats extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The number of emails that were not allowed to be delivered by ISPs.

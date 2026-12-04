@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Marketing\FieldDefinitions;
 /**
  * Example: {"name":"custom_field_name","field_type":"Text"}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'field_type',

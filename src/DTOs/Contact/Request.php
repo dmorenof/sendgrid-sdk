@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Contact;
 /**
  * contact-request
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'address_line_1' => [

@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs;
  * List all Subusers for a parent response
  * Example: {"disabled":false,"email":"example&#64;example.com","id":1234,"username":"example_subuser"}
  */
-final class Subuser extends \Dmorenof\SdkRuntime\DTO
+final class Subuser extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'disabled',

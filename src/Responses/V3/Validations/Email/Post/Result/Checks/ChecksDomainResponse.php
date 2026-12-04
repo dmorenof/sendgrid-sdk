@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Validations\Email\Post\Result\Checks;
 /**
  * Checks on the domain portion of the email address.
  */
-final class ChecksDomainResponse extends \Dmorenof\SdkRuntime\DTO
+final class ChecksDomainResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'has_mx_or_a_record',

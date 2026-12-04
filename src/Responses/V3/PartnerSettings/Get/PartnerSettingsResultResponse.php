@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\PartnerSettings\Get;
 
-final class PartnerSettingsResultResponse extends \Dmorenof\SdkRuntime\DTO
+final class PartnerSettingsResultResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'description',

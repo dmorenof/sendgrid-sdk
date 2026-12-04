@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\VerifiedSenders\StepsCompleted\Get;
 
-final class StepsCompletedResultsResponse extends \Dmorenof\SdkRuntime\DTO
+final class StepsCompletedResultsResponse extends \SDKGenerator\Runtime\DTO
 {
     public bool $domain_verified;
     public bool $sender_verified;

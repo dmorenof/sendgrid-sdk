@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Marketing\Contacts\Search\Emails\Post;
 
-final class ResultMapResponse extends \Dmorenof\SdkRuntime\Map
+final class ResultMapResponse extends \SDKGenerator\Runtime\Map
 {
     protected const string VALUE_TYPE = 'mixed';
     protected const bool VALUE_NULLABLE = false;

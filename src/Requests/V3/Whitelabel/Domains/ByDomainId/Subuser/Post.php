@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Whitelabel\Domains\ByDomainId\Subuser;
 /**
  * Example: {"username":"jdoe"}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'username',
