@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Sso;
 
-final class TeammatesBaseRequestProps extends \Dmorenof\SdkRuntime\DTO
+final class TeammatesBaseRequestProps extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'first_name',

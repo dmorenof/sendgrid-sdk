@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\MailSettings\Get;
 
-final class MailSettingsResultResponse extends \Dmorenof\SdkRuntime\DTO
+final class MailSettingsResultResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'description',

@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * Suppression Group Request Base
  */
-final class SuppressionGroupRequestBaseProps extends \Dmorenof\SdkRuntime\DTO
+final class SuppressionGroupRequestBaseProps extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

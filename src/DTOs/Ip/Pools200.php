@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Ip;
  * IP Pools: Pool Resp
  * Example: {"name":"sunt sint enim"}
  */
-final class Pools200 extends \Dmorenof\SdkRuntime\DTO
+final class Pools200 extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The name of the IP pool.

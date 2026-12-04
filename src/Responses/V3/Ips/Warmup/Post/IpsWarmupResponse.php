@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Ips\Warmup\Post;
 
-final class IpsWarmupResponse extends \Dmorenof\SdkRuntime\DTO
+final class IpsWarmupResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ip',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Singlesend\Request;
 
-final class EmailConfigDTO extends \Dmorenof\SdkRuntime\DTO
+final class EmailConfigDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The URL allowing recipients to unsubscribe — you must provide this or the `suppression_group_id`.

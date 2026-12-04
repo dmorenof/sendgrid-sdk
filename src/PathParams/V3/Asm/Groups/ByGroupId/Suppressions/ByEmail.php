@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\PathParams\V3\Asm\Groups\ByGroupId\Suppressions;
 
-final class ByEmail extends \Dmorenof\SdkRuntime\DTO
+final class ByEmail extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'email',

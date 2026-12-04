@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Integration\Input;
 /**
  * The configurable filters for SendGrid to destination email event forwarding.
  */
-final class FiltersDTO extends \Dmorenof\SdkRuntime\DTO
+final class FiltersDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'email_events',

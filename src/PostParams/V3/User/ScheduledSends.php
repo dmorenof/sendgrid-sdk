@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\PostParams\V3\User;
 
-final class ScheduledSends extends \Dmorenof\SdkRuntime\DTO
+final class ScheduledSends extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

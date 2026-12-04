@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\SendIps\Pools\Get;
 
-final class PoolsResultResponse extends \Dmorenof\SdkRuntime\DTO
+final class PoolsResultResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'ips_preview' => [

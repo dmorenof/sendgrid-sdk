@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Mail;
  * Mail Settings: Footer
  * Example: {"enabled":true,"html_content":"Example HTML content","plain_content":"Example plain content"}
  */
-final class SettingsFooter extends \Dmorenof\SdkRuntime\DTO
+final class SettingsFooter extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates if the Footer mail setting is currently enabled.

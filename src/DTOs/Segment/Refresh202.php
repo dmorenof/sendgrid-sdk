@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Segment;
  * segment_refresh_response
  * Example: {"job_id":"1588e03b-50aa-454a-97d1-e1530345a5ec"}
  */
-final class Refresh202 extends \Dmorenof\SdkRuntime\DTO
+final class Refresh202 extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID of the manual refresh job. Used only for internal purposes.

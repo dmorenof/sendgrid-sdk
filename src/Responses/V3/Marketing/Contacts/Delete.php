@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Marketing\Contacts;
 /**
  * The deletion job has been accepted and is being processed.
  */
-final class Delete extends \Dmorenof\SdkRuntime\DTO
+final class Delete extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'job_id',

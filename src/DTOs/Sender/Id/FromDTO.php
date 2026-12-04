@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Sender\Id;
 
-final class FromDTO extends \Dmorenof\SdkRuntime\DTO
+final class FromDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The email address from which your recipient will receive emails.

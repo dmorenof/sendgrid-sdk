@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\GetValidationsEmailJobsJobId200Response;
 
-final class ResultDTO extends \Dmorenof\SdkRuntime\DTO
+final class ResultDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Array containing error messages related to the Bulk Email Address Validation Job. Array is empty if no errors ocurred.

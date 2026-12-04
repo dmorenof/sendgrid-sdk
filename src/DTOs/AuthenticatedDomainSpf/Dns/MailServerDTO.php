@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\AuthenticatedDomainSpf\Dns;
 /**
  * Designates which mail server is responsible for accepting messages from a domain.
  */
-final class MailServerDTO extends \Dmorenof\SdkRuntime\DTO
+final class MailServerDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'data',

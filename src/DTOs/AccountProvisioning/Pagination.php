@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\AccountProvisioning;
  * Pagination
  * Example: {"last":"sg2a2bcd3ef4ab5c67d8efab91c01de2fa"}
  */
-final class Pagination extends \Dmorenof\SdkRuntime\DTO
+final class Pagination extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The last item returned

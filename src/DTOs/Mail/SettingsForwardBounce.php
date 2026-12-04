@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Mail;
  * Mail Settings: Forward Bounce
  * Example: {"enabled":false,"email":"email&#64;example.com"}
  */
-final class SettingsForwardBounce extends \Dmorenof\SdkRuntime\DTO
+final class SettingsForwardBounce extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The email address that you would like your bounce reports forwarded to.

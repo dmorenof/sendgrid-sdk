@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\MailSettings\Template;
 /**
  * Example: {"enabled":true,"html_content":"<% body %>"}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates if you want to enable the legacy email template mail setting.

@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Singlesend;
 /**
  * singlesend-schedule
  */
-final class Schedule extends \Dmorenof\SdkRuntime\DTO
+final class Schedule extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'send_at',

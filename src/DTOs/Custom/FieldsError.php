@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Custom;
 /**
  * error
  */
-final class FieldsError extends \Dmorenof\SdkRuntime\DTO
+final class FieldsError extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',

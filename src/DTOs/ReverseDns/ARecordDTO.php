@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\ReverseDns;
 
-final class ARecordDTO extends \Dmorenof\SdkRuntime\DTO
+final class ARecordDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'data',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Suppression\SpamReports\Get;
 
-final class SuppressionSpamReportsResponse extends \Dmorenof\SdkRuntime\DTO
+final class SuppressionSpamReportsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created',

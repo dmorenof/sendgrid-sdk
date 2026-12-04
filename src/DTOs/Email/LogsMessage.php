@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Email;
  * Summary information for a single message matching the filter.
  *
  */
-final class LogsMessage extends \Dmorenof\SdkRuntime\DTO
+final class LogsMessage extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'from_email',

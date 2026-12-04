@@ -7,6 +7,6 @@ namespace SendGridSDK\DTOs\Mc\TestError\Response\ErrorsItem;
 /**
  * When applicable, this property value will be helper text or a link to documentation to help you troubleshoot the error.
  */
-final class HelpDTO extends \Dmorenof\SdkRuntime\DTO
+final class HelpDTO extends \SDKGenerator\Runtime\DTO
 {
 }

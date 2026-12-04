@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Whitelabel\Dns\Email;
 /**
  * Example: {"link_id":29719392,"domain_id":46873408,"email":"my_colleague&#64;example.com","message":"DNS Record for verification"}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'domain_id',

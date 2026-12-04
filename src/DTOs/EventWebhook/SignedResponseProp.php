@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\EventWebhook;
 
-final class SignedResponseProp extends \Dmorenof\SdkRuntime\DTO
+final class SignedResponseProp extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The public key you can use to verify the SendGrid signature.

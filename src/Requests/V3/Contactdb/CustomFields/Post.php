@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Contactdb\CustomFields;
 /**
  * Example: {"name":"pet","type":"text"}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public string $name;
     public string $type;

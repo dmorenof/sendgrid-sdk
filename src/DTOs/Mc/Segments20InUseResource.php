@@ -9,7 +9,7 @@ namespace SendGridSDK\DTOs\Mc;
  *
  * A kind of resource that is using a segment, and so is blocking its deletion.
  */
-final class Segments20InUseResource extends \Dmorenof\SdkRuntime\DTO
+final class Segments20InUseResource extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ids',

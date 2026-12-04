@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Requests\V3\Marketing\Contacts\Imports;
 
-final class Put extends \Dmorenof\SdkRuntime\DTO
+final class Put extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'field_mappings',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Subusers\BySubuserName\Ips;
 
-final class Put extends \Dmorenof\SdkRuntime\DTO
+final class Put extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The IP addresses that are assigned to the subuser.

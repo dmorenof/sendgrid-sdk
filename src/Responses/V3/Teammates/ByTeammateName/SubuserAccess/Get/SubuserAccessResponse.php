@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Teammates\ByTeammateName\SubuserAccess\Get;
 /**
  * An array of Subusers to which the Teammate has access.
  */
-final class SubuserAccessResponse extends \Dmorenof\SdkRuntime\DTO
+final class SubuserAccessResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates if the Subuser is active for the SendGrid account.

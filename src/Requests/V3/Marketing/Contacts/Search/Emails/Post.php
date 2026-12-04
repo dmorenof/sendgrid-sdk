@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Marketing\Contacts\Search\Emails;
 /**
  * Example: {"emails":["jane_doe&#64;example.com","john_doe&#64;example.com","joann_doe&#64;example.com"]}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'emails',

@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Link\Branding200;
 /**
  * The DNS records generated for this link branding.
  */
-final class DnsDTO extends \Dmorenof\SdkRuntime\DTO
+final class DnsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'domain_cname',

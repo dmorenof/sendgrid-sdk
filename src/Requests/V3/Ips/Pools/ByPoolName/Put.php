@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Ips\Pools\ByPoolName;
 /**
  * Example: {"name":"new_pool_name"}
  */
-final class Put extends \Dmorenof\SdkRuntime\DTO
+final class Put extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'name' => [

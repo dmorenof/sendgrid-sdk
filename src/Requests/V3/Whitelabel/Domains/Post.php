@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Whitelabel\Domains;
 /**
  * Example: {"domain":"example.com","subdomain":"news","username":"john&#64;example.com","ips":["192.168.1.1","192.168.1.2"],"custom_spf":true,"default":true,"automatic_security":false,"custom_dkim_selector":"string","region":"global"}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'domain',

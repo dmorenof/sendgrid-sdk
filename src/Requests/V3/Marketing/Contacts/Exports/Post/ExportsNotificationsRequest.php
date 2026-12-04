@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Requests\V3\Marketing\Contacts\Exports\Post;
 
-final class ExportsNotificationsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ExportsNotificationsRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $email;
 

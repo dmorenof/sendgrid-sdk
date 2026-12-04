@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Ab;
 /**
  * abTest_summary
  */
-final class TestSummary extends \Dmorenof\SdkRuntime\DTO
+final class TestSummary extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'duration',

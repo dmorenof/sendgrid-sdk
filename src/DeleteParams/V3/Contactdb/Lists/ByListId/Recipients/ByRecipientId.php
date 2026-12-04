@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DeleteParams\V3\Contactdb\Lists\ByListId\Recipients;
 
-final class ByRecipientId extends \Dmorenof\SdkRuntime\DTO
+final class ByRecipientId extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

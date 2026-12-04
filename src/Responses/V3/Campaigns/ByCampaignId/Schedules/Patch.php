@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Campaigns\ByCampaignId\Schedules;
 /**
  * Update a Scheduled Campaign response
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

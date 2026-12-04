@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs;
  * full_segment
  * Example: {"id":"58567a46-305e-48d1-b4f8-a006c906920e","contacts_count":9266921,"created_at":"2085-08-08T21:07:05.692Z","sample_updated_at":"3407-09-25T04:25:02.140Z","updated_at":"4431-05-07T22:23:22.352Z","contacts_sample":[{"id":"c1183ada-b784-49ac-9b1f-50e73578a6dc","email":"ft88&#64;d.izxx","external_id":"1234","alternate_emails":["yKDUP11FDch&#64;QoU.vwy","ZNSN5&#64;czAMqPi.at","7wr51kFVVKlcBSH&#64;DWxOueOZepetzBrku.qosk","iib-ObtO7Fxz5&#64;vLJPRIFKPOqJGCEqcIDab.ypn"],"first_name":"est","last_name":"eiusmod in laboris velit cupidatat","address_line_1":"sunt aliqua","address_line_2":"sit proident Lorem veniam labore","city":"ȎţȸÛ\tč\u000bCŁ","state_province_region":"ut proident","postal_code":30296612,"country":"do reprehenderit qui","custom_fields":{"custom_field_name2":"in consectetur ut aliqua sint","custom_field_name1":"esse"}}],"name":"culpa","query_dsl":"cillum eiusmod","parent_list_id":"2357714d-3d82-4c80-826c-b44a4147f81c","next_sample_update":""}
  */
-final class FullSegment extends \Dmorenof\SdkRuntime\DTO
+final class FullSegment extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'contacts_count',
@@ -111,7 +111,7 @@ final class FullSegment extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'contacts_count' => is_int($value) ? $this->contacts_count = $value : parent::assignMember($name, $value),
-            'contacts_sample' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contacts_sample = new \SendGridSDK\Collections\FullSegment\ContactsSampleCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SendGridSDK\DTOs\Contact\Response::class)) : parent::assignMember($name, $value),
+            'contacts_sample' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contacts_sample = new \SendGridSDK\Collections\FullSegment\ContactsSampleCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendGridSDK\DTOs\Contact\Response::class)) : parent::assignMember($name, $value),
             'created_at' => is_string($value) ? $this->created_at = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),

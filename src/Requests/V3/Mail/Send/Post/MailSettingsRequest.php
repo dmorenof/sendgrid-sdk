@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Mail\Send\Post;
 /**
  * A collection of different mail settings that you can use to specify how you would like this email to be handled. Mail settings provide extra functionality to your mail send. See [**Mail Settings**](https://docs.sendgrid.com/ui/account-and-settings/mail) for more information.
  */
-final class MailSettingsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MailSettingsRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Allows you to bypass the bounce list to ensure that the email is delivered to recipients. Spam report and unsubscribe lists will still be checked; addresses on these other lists will not receive the message. This filter cannot be combined with the `bypass_list_management` filter. See the [the "Bypass suppressions" section of our **Suppressions Overview**](https://sendgrid.com/docs/ui/sending-email/index-suppressions/#bypass-suppressions) for more about bypass filters.

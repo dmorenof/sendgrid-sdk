@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Contactdb\Recipient200;
 
-final class RecipientsDTO extends \Dmorenof\SdkRuntime\DTO
+final class RecipientsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'email',
@@ -56,7 +56,7 @@ final class RecipientsDTO extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'created_at' => is_float($value) ? $this->created_at = $value : parent::assignMember($name, $value),
-            'custom_fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->custom_fields = new \SendGridSDK\Collections\Contactdb\Recipient200\RecipientsItem\CustomFieldsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SendGridSDK\DTOs\Contactdb\CustomFieldIdValue::class)) : parent::assignMember($name, $value),
+            'custom_fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->custom_fields = new \SendGridSDK\Collections\Contactdb\Recipient200\RecipientsItem\CustomFieldsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendGridSDK\DTOs\Contactdb\CustomFieldIdValue::class)) : parent::assignMember($name, $value),
             'email' => is_string($value) ? $this->email = $value : parent::assignMember($name, $value),
             'first_name' => $value === null || is_string($value) ? $this->first_name = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),

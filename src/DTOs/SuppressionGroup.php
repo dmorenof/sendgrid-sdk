@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * Suppressions: Suppression Group
  */
-final class SuppressionGroup extends \Dmorenof\SdkRuntime\DTO
+final class SuppressionGroup extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'description',

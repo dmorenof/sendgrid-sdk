@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Browsers\Stats\Get;
 
-final class BrowsersStatsResponse extends \Dmorenof\SdkRuntime\DTO
+final class BrowsersStatsResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The date that the statistics were gathered.

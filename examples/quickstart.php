@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 require __DIR__ . '/../vendor/autoload.php';
 
-use Dmorenof\SdkRuntime\Security\SecurityCredentials;
+use SDKGenerator\Runtime\Security\SecurityCredentials;
 use SendGridSDK\Configuration;
 use SendGridSDK\TwilioSendGridV3APISDK;
 use SendGridSDK\V3\ApiKeys;

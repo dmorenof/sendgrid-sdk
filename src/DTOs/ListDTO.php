@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * list
  */
-final class ListDTO extends \Dmorenof\SdkRuntime\DTO
+final class ListDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'id' => [

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\PutParams\V3\ApiKeys;
 
-final class ByApiKeyId extends \Dmorenof\SdkRuntime\DTO
+final class ByApiKeyId extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

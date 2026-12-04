@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\CategoryStats;
 
-final class StatsDTO extends \Dmorenof\SdkRuntime\DTO
+final class StatsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Categories\Get;
 
-final class CategoriesResponse extends \Dmorenof\SdkRuntime\DTO
+final class CategoriesResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'category',

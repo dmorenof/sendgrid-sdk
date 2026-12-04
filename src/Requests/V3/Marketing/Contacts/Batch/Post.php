@@ -8,7 +8,7 @@ namespace SendGridSDK\Requests\V3\Marketing\Contacts\Batch;
  * Array of IDs
  * Example: {"ids":["1234","1235"]}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ids',

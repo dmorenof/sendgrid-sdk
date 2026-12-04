@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\ApiKeys\ByApiKeyId;
 /**
  * Example: {"name":"Profiles key","scopes":["user.profile.read","user.profile.update"]}
  */
-final class Put extends \Dmorenof\SdkRuntime\DTO
+final class Put extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

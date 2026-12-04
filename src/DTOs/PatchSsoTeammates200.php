@@ -9,7 +9,7 @@ namespace SendGridSDK\DTOs;
  *
  * Successful SSO Teammates PATCH response.
  */
-final class PatchSsoTeammates200 extends \Dmorenof\SdkRuntime\DTO
+final class PatchSsoTeammates200 extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The Teammate's street address.

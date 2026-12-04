@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Alerts;
 /**
  * Example: {"type":"stats_notification","email_to":"example&#64;example.com","frequency":"daily"}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'email_to',

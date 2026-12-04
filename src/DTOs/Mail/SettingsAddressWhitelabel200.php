@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Mail;
  * Mail Settings: Address Whitelabel
  * Example: {"enabled":true,"list":["email1&#64;example.com","example.com"]}
  */
-final class SettingsAddressWhitelabel200 extends \Dmorenof\SdkRuntime\DTO
+final class SettingsAddressWhitelabel200 extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'list' => 'list_',

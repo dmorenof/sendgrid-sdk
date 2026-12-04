@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * dropped
  */
-final class DroppedEvent extends \Dmorenof\SdkRuntime\DTO
+final class DroppedEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'email',

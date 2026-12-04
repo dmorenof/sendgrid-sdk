@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Campaigns\ByCampaignId\Schedules;
 /**
  * View Scheduled Time of a Campaign response
  */
-final class Get extends \Dmorenof\SdkRuntime\DTO
+final class Get extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'send_at',

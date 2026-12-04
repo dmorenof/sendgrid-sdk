@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\User\Webhooks\Event\Settings\Signed\ById;
 
-final class Get extends \Dmorenof\SdkRuntime\DTO
+final class Get extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A unique string used to identify the webhook. A webhook's ID is generated programmatically and cannot be changed after creation. You can assign a natural language identifier to your webhook using the `friendly_name` property.

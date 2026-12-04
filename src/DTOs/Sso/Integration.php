@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Sso;
 /**
  * Single Sign-On Integration
  */
-final class Integration extends \Dmorenof\SdkRuntime\DTO
+final class Integration extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

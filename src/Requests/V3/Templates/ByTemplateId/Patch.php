@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Templates\ByTemplateId;
 /**
  * Example: {"name":"new_example_name"}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'name' => [

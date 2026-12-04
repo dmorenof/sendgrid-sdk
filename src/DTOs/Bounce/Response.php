@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Bounce;
  * Bounce Response
  * Example: {"created":1250337600,"email":"example&#64;example.com","reason":"550 5.1.1 The email account that you tried to reach does not exist. Please try double-checking the recipient's email address for typos or unnecessary spaces. Learn more at  https://support.google.com/mail/answer/6596 o186si2389584ioe.63 - gsmtp ","status":"5.1.1"}
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The unix timestamp for when the bounce record was created at SendGrid.

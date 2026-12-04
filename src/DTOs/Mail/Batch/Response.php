@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Mail\Batch;
  * Mail Batch and Batch ID Response Schema
  * Example: {"batch_id":"HkJ5yLYULb7Rj8GKSx7u025ouWVlMgAi"}
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A mail batch ID.

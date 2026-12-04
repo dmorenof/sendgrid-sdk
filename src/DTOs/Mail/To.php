@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Mail;
 /**
  * To Email Object
  */
-final class To extends \Dmorenof\SdkRuntime\DTO
+final class To extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'email',

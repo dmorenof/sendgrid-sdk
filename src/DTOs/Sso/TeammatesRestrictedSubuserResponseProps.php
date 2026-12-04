@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Sso;
 
-final class TeammatesRestrictedSubuserResponseProps extends \Dmorenof\SdkRuntime\DTO
+final class TeammatesRestrictedSubuserResponseProps extends \SDKGenerator\Runtime\DTO
 {
     /**
      * When this property is set to `true`, the Teammate has permissions to operate only on behalf of a Subuser. This property value is `true` when the `subuser_access` property is not empty. The `subuser_access` property determines which Subusers the Teammate may act on behalf of.

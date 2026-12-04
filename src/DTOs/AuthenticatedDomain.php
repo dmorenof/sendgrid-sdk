@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs;
  * Domain Authentication - Mandatory Subdomain
  * Example: {"id":45373692,"user_id":66036447,"subdomain":"sub","domain":"example.com","username":"jdoe","ips":["127.0.0.1"],"custom_spf":false,"default":true,"legacy":false,"automatic_security":true,"valid":true,"dns":{"mail_cname":{"valid":true,"type":"cname","host":"mail.example.com","data":"u7.wl.sendgrid.net"},"dkim1":{"valid":true,"type":"cname","host":"s1._domainkey.example.com","data":"s1._domainkey.u7.wl.sendgrid.net"},"dkim2":{"valid":true,"type":"cname","host":"s2._domainkey.example.com","data":"s2._domainkey.u7.wl.sendgrid.net"}}}
  */
-final class AuthenticatedDomain extends \Dmorenof\SdkRuntime\DTO
+final class AuthenticatedDomain extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'automatic_security',

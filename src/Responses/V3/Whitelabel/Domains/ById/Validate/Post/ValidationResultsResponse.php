@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Whitelabel\Domains\ById\Validate\Post;
 /**
  * The individual DNS records that are checked when validating, including the reason for any invalid DNS records.
  */
-final class ValidationResultsResponse extends \Dmorenof\SdkRuntime\DTO
+final class ValidationResultsResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A DNS record for this authenticated domain.

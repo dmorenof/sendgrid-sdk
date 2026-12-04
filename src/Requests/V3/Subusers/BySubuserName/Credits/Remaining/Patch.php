@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Subusers\BySubuserName\Credits\Remaining;
 /**
  * Example: {"allocation_update":99}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'allocation_update',

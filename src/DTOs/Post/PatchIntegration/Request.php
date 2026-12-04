@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Post\PatchIntegration;
 /**
  * Create Integration Request
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'enabled',

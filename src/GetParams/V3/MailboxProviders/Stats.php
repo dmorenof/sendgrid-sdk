@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\GetParams\V3\MailboxProviders;
 
-final class Stats extends \Dmorenof\SdkRuntime\DTO
+final class Stats extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'start_date',

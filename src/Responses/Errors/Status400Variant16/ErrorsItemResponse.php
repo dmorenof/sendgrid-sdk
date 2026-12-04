@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\Errors\Status400Variant16;
 
-final class ErrorsItemResponse extends \Dmorenof\SdkRuntime\DTO
+final class ErrorsItemResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID of a Webhook that exists on your account that is already configured to send events to the endpoint URL you provided.

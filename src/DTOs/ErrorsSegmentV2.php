@@ -9,7 +9,7 @@ namespace SendGridSDK\DTOs;
  *
  * If the request is incorrect, an array of errors will be returned.
  */
-final class ErrorsSegmentV2 extends \Dmorenof\SdkRuntime\DTO
+final class ErrorsSegmentV2 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'errors',

@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\RecipientsDataErasure;
  * JobId
  * Example: {"job_id":"12a975bd-c742-4713-8f47-cb3ae4e56c74"}
  */
-final class JobId extends \Dmorenof\SdkRuntime\DTO
+final class JobId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'job_id',

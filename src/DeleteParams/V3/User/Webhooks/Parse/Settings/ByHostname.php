@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DeleteParams\V3\User\Webhooks\Parse\Settings;
 
-final class ByHostname extends \Dmorenof\SdkRuntime\DTO
+final class ByHostname extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

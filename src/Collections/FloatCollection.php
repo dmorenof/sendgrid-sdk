@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Collections;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<float> */
-final class FloatCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<float> */
+final class FloatCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = 'double';
 }

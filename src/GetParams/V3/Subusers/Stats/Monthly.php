@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\GetParams\V3\Subusers\Stats;
 
-final class Monthly extends \Dmorenof\SdkRuntime\DTO
+final class Monthly extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'date',

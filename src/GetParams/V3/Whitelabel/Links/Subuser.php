@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\GetParams\V3\Whitelabel\Links;
 
-final class Subuser extends \Dmorenof\SdkRuntime\DTO
+final class Subuser extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'username',

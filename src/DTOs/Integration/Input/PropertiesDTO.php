@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Integration\Input;
 /**
  * The properties of an Integration required to send events to a specific third-party application.
  */
-final class PropertiesDTO extends \Dmorenof\SdkRuntime\DTO
+final class PropertiesDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'destination_region',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Email\LogsGetMessagesByFilter;
 
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'messages',
@@ -19,7 +19,7 @@ final class Response extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'messages' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->messages = new \SendGridSDK\Collections\Email\LogsGetMessagesByFilter\Response\MessagesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SendGridSDK\DTOs\Email\LogsMessage::class)) : parent::assignMember($name, $value),
+            'messages' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->messages = new \SendGridSDK\Collections\Email\LogsGetMessagesByFilter\Response\MessagesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendGridSDK\DTOs\Email\LogsMessage::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

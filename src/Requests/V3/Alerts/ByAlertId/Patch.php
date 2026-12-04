@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Alerts\ByAlertId;
 /**
  * Example: {"email_to":"example&#64;example.com"}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The new email address you want your alert to be sent to.

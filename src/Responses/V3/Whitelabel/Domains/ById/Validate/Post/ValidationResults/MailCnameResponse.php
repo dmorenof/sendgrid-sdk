@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Whitelabel\Domains\ById\Validate\Post\Validat
 /**
  * The CNAME record for the authenticated domain.
  */
-final class MailCnameResponse extends \Dmorenof\SdkRuntime\DTO
+final class MailCnameResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The reason this record is invalid.

@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Whitelabel\Links\ById;
 /**
  * Example: {"default":true}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'default' => 'default_',

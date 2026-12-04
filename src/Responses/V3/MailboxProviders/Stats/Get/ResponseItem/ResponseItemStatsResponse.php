@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\MailboxProviders\Stats\Get\ResponseItem;
 
-final class ResponseItemStatsResponse extends \Dmorenof\SdkRuntime\DTO
+final class ResponseItemStatsResponse extends \SDKGenerator\Runtime\DTO
 {
     public \SendGridSDK\DTOs\AdvancedStats\MailboxProvider $metrics;
     /**

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Ips\Post;
 
-final class IpsIpsResponse extends \Dmorenof\SdkRuntime\DTO
+final class IpsIpsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ip',

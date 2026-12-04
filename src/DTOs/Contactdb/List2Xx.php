@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Contactdb;
  * ContactDB lists
  * Example: {"id":1,"name":"listname","recipient_count":0}
  */
-final class List2Xx extends \Dmorenof\SdkRuntime\DTO
+final class List2Xx extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

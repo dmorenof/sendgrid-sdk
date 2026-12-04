@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Teammates\Pending\Get;
 
-final class PendingResultResponse extends \Dmorenof\SdkRuntime\DTO
+final class PendingResultResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Email address teammate invite will be sent to

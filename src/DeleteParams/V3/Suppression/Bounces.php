@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DeleteParams\V3\Suppression;
 
-final class Bounces extends \Dmorenof\SdkRuntime\DTO
+final class Bounces extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

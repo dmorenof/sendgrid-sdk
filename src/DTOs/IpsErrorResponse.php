@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * Example: {"errors":[{"field":"field_name","message":"error message"}]}
  */
-final class IpsErrorResponse extends \Dmorenof\SdkRuntime\DTO
+final class IpsErrorResponse extends \SDKGenerator\Runtime\DTO
 {
     public \SendGridSDK\Collections\IpsErrorResponse\ErrorsCollection $errors;
     /**

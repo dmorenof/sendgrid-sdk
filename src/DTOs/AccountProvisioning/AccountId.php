@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\AccountProvisioning;
  * AccountID
  * Example: {"account_id":"sg2a2bcd3ef4ab5c67d8efab91c01de2fa"}
  */
-final class AccountId extends \Dmorenof\SdkRuntime\DTO
+final class AccountId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'account_id',

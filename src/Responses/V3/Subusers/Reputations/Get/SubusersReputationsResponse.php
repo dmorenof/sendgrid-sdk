@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Subusers\Reputations\Get;
 
-final class SubusersReputationsResponse extends \Dmorenof\SdkRuntime\DTO
+final class SubusersReputationsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'reputation',

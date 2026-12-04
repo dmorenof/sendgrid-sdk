@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Requests\V3\User\Webhooks\Security\Policies\Post;
 
-final class PoliciesSignatureRequest extends \Dmorenof\SdkRuntime\DTO
+final class PoliciesSignatureRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $enabled;
 

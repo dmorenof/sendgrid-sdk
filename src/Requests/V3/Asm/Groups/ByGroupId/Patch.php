@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Asm\Groups\ByGroupId;
 /**
  * Example: {"id":103,"name":"Item Suggestions","description":"Suggestions for items our users might like."}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'description' => [

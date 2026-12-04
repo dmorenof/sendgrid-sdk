@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Singlesend;
 /**
  * singlesend_response
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'categories' => [

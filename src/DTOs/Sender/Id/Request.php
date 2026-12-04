@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Sender\Id;
  * Sender ID Request
  * Example: {"nickname":"My Sender ID","from":{"email":"from&#64;example.com","name":"Example INC"},"reply_to":{"email":"replyto&#64;example.com","name":"Example INC"},"address":"123 Elm St.","address_2":"Apt. 456","city":"Denver","state":"Colorado","zip":"80202","country":"United States"}
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The physical address of the sender identity.

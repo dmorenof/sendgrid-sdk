@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Ip\AddressManagementError\Response;
 
-final class ErrorsDTO extends \Dmorenof\SdkRuntime\DTO
+final class ErrorsDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates which field caused the error. This may be an empty string if no specific field is responsible for the error.

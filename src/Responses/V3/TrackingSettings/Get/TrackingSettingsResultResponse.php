@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\TrackingSettings\Get;
 
-final class TrackingSettingsResultResponse extends \Dmorenof\SdkRuntime\DTO
+final class TrackingSettingsResultResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A description about the event that is being tracked.

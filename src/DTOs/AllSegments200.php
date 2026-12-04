@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * all_segments_response
  */
-final class AllSegments200 extends \Dmorenof\SdkRuntime\DTO
+final class AllSegments200 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'contacts_count',

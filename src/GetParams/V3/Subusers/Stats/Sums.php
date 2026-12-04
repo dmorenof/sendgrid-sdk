@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\GetParams\V3\Subusers\Stats;
 
-final class Sums extends \Dmorenof\SdkRuntime\DTO
+final class Sums extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'start_date',

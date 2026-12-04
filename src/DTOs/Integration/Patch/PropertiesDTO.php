@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Integration\Patch;
 /**
  * The properties of an Integration required to send events to a specific third-party application.
  */
-final class PropertiesDTO extends \Dmorenof\SdkRuntime\DTO
+final class PropertiesDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The workspace region where the Segment Source write key lives.

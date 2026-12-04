@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs;
 
-final class Forbidden extends \Dmorenof\SdkRuntime\DTO
+final class Forbidden extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The error message tells you the cause of failure.

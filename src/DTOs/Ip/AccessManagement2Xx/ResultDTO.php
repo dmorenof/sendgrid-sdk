@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Ip\AccessManagement2Xx;
 
-final class ResultDTO extends \Dmorenof\SdkRuntime\DTO
+final class ResultDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A Unix timestamp indicating when the IP was added to the allow list.

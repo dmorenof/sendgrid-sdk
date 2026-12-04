@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Mail\Send\Post\TrackingSettings;
 /**
  * Allows you to track if a recipient clicked a link in your email.
  */
-final class ClickTrackingRequest extends \Dmorenof\SdkRuntime\DTO
+final class ClickTrackingRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates if this setting is enabled.

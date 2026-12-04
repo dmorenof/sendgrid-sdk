@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\PatchParams\V3\Campaigns\ByCampaignId;
 
-final class Schedules extends \Dmorenof\SdkRuntime\DTO
+final class Schedules extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

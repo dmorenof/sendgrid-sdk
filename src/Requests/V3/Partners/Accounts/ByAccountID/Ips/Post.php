@@ -9,7 +9,7 @@ namespace SendGridSDK\Requests\V3\Partners\Accounts\ByAccountID\Ips;
  *
  * Request to add IP addresses to an account. Maximum of 10 IPs per request, all from the same region.
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'count',

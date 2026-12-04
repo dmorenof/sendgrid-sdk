@@ -9,7 +9,7 @@ namespace SendGridSDK\DTOs\AdvancedStats;
  *
  * The individual events and their stats.
  */
-final class Opens extends \Dmorenof\SdkRuntime\DTO
+final class Opens extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The total number of times your emails were opened by recipients.

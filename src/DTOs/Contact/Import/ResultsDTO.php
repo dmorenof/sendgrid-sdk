@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Contact\Import;
 /**
  * Result map of the import job.
  */
-final class ResultsDTO extends \Dmorenof\SdkRuntime\DTO
+final class ResultsDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Created contact count from the import.

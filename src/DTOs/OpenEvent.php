@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * open
  */
-final class OpenEvent extends \Dmorenof\SdkRuntime\DTO
+final class OpenEvent extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'email',

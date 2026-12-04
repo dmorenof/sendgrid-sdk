@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * Settings: Subscription Tracking
  */
-final class SubscriptionTrackingSettings extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionTrackingSettings extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates if subscription tracking is enabled.

@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\MailSettings\AddressWhitelist;
 /**
  * Example: {"enabled":true,"list":["email1&#64;example.com","example.com"]}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'list' => 'list_',

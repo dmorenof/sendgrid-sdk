@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Api\Key;
  * API Key Name and ID
  * Example: {"api_key_id":"qfTQ6KG0QBiwWdJ0-pCLCA","name":"Mail Send"}
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID of your API Key.

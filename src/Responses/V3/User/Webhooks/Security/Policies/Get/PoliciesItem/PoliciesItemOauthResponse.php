@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\User\Webhooks\Security\Policies\Get\PoliciesItem;
 
-final class PoliciesItemOauthResponse extends \Dmorenof\SdkRuntime\DTO
+final class PoliciesItemOauthResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $client_id;
     public \SendGridSDK\Collections\StringCollection $scopes;

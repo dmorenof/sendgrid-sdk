@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Whitelabel\Domains\ById\Validate\Post\Validat
 /**
  * A DNS record for this authenticated domain.
  */
-final class ResultsDkim1Response extends \Dmorenof\SdkRuntime\DTO
+final class ResultsDkim1Response extends \SDKGenerator\Runtime\DTO
 {
     public ?string $reason;
     /**

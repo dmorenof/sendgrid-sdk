@@ -9,7 +9,7 @@ namespace SendGridSDK\DTOs\Post;
  *
  * Successful SSO Teammates POST Response.
  */
-final class SsoTeammates201 extends \Dmorenof\SdkRuntime\DTO
+final class SsoTeammates201 extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Teammate's email address. This email address also functions as the Teammate's username and must match the address assigned to the user in your IdP. This address cannot be changed after the Teammate is created.

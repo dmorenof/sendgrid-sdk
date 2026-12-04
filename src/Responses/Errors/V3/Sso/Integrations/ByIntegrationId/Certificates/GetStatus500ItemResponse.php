@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\Errors\V3\Sso\Integrations\ByIntegrationId\Certificates;
 
-final class GetStatus500ItemResponse extends \Dmorenof\SdkRuntime\DTO
+final class GetStatus500ItemResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $error_id;
     public ?string $field;

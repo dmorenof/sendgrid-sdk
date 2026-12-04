@@ -8,7 +8,7 @@ namespace SendGridSDK\Responses\V3\Marketing\Contacts\Search\Emails;
  * An object containing one or more of the email addresses matching the searched addresses in your contacts.
  * Example: {"result":{"jane_doe&#64;example.com":{"contact":{"address_line_1":"","address_line_2":"","alternate_emails":["janedoe&#64;example1.com"],"city":"","country":"","email":"jane_doe&#64;example.com","first_name":"Jane","id":"asdf-Jkl-zxCvBNm","last_name":"Doe","list_ids":[],"segment_ids":[],"postal_code":"","state_province_region":"","phone_number":"","whatsapp":"","line":"","facebook":"","unique_name":"","custom_fields":[],"created_at":"2021-03-02T15:25:47Z","updated_at":"2021-03-30T15:26:16Z","_metadata":{"self":"<metadata_url>"}}},"john_doe&#64;example.com":{"contact":{"address_line_1":"","address_line_2":"","alternate_emails":[],"city":"","country":"","email":"john_doe&#64;example.com","first_name":"Jane","id":"asdf-Jkl-qWeRTy","last_name":"Doe","list_ids":[],"segment_ids":[],"postal_code":"","state_province_region":"","phone_number":"","whatsapp":"","line":"","facebook":"","unique_name":"","custom_fields":[],"created_at":"2020-01-02T15:25:47Z","updated_at":"2020-12-20T15:26:16Z","_metadata":{"self":"<metadata_url>"}}},"joann_doe&#64;example.com":{"error":"contact not found"}}}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'result' => [

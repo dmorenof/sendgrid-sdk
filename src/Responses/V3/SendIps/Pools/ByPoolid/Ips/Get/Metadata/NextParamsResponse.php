@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\SendIps\Pools\ByPoolid\Ips\Get\Metadata;
 /**
  * A collection of fields that can be used to work the endpoint.
  */
-final class NextParamsResponse extends \Dmorenof\SdkRuntime\DTO
+final class NextParamsResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Specifies which items to be returned by the API. When the `after_key` is specified, the API will return items beginning from the first item after the item specified. This parameter can be used in combination with `limit` to iterate through paginated results. The `after_key` cannot be used in combination with the `before_key` parameter.

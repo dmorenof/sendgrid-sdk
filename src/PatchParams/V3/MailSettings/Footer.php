@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\PatchParams\V3\MailSettings;
 
-final class Footer extends \Dmorenof\SdkRuntime\DTO
+final class Footer extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

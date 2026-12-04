@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Contactdb;
  * ContactDB: Recipient Count
  * Example: {"recipient_count":1234}
  */
-final class RecipientCount200 extends \Dmorenof\SdkRuntime\DTO
+final class RecipientCount200 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'recipient_count',

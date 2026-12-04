@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\PatchParams\V3\Alerts;
 
-final class ByAlertId extends \Dmorenof\SdkRuntime\DTO
+final class ByAlertId extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

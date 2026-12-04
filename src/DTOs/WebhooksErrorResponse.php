@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * Example: {"errors":[{"field":"field_name","message":"error message"}]}
  */
-final class WebhooksErrorResponse extends \Dmorenof\SdkRuntime\DTO
+final class WebhooksErrorResponse extends \SDKGenerator\Runtime\DTO
 {
     public \SendGridSDK\Collections\WebhooksErrorResponse\ErrorsCollection $errors;
     /**

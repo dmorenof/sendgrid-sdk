@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Email;
 
-final class OneOfLogsEvent extends \Dmorenof\SdkRuntime\OneOf
+final class OneOfLogsEvent extends \SDKGenerator\Runtime\OneOf
 {
     protected const array TYPES = [\SendGridSDK\DTOs\Bounce\Event::class, \SendGridSDK\DTOs\ClickEvent::class, \SendGridSDK\DTOs\DeferredEvent::class, \SendGridSDK\DTOs\DeliveredEvent::class, \SendGridSDK\DTOs\DroppedEvent::class, \SendGridSDK\DTOs\OpenEvent::class, \SendGridSDK\DTOs\ProcessedEvent::class, \SendGridSDK\DTOs\ReceivedEvent::class, \SendGridSDK\DTOs\SpamReportEvent::class, \SendGridSDK\DTOs\GroupUnsubscribeEvent::class, \SendGridSDK\DTOs\GroupResubscribeEvent::class, \SendGridSDK\DTOs\UnsubscribeEvent::class];
     protected const array SELECTOR = [

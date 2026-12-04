@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Validations\Email\Jobs;
 /**
  * Example: {"file_type":"csv"}
  */
-final class Put extends \Dmorenof\SdkRuntime\DTO
+final class Put extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'file_type',

@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Segment;
 /**
  * segment_update
  */
-final class Update extends \Dmorenof\SdkRuntime\DTO
+final class Update extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'name' => [

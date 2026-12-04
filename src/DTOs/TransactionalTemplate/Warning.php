@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\TransactionalTemplate;
  * Warning
  * Example: {"message":"A sample warning message."}
  */
-final class Warning extends \Dmorenof\SdkRuntime\DTO
+final class Warning extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Warning message for the user

@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\User\Account;
 /**
  * GET User Account response
  */
-final class Get extends \Dmorenof\SdkRuntime\DTO
+final class Get extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'reputation',

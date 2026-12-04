@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * Example: {"errors":[{"field":"field_name","message":"error message"}]}
  */
-final class LmcCampaignsErrorResponse extends \Dmorenof\SdkRuntime\DTO
+final class LmcCampaignsErrorResponse extends \SDKGenerator\Runtime\DTO
 {
     public \SendGridSDK\Collections\LmcCampaignsErrorResponse\ErrorsCollection $errors;
     /**

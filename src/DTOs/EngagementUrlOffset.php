@@ -10,7 +10,7 @@ namespace SendGridSDK\DTOs;
  *
  * Example: {"index":0,"type":"html"}
  */
-final class EngagementUrlOffset extends \Dmorenof\SdkRuntime\DTO
+final class EngagementUrlOffset extends \SDKGenerator\Runtime\DTO
 {
     public int $index;
     public \SendGridSDK\Enums\EngagementUrlContentType $type;

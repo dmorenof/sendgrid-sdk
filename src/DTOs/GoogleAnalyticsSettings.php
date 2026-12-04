@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs;
  * Settings: Google Analytics
  * Example: {"enabled":true,"utm_source":"sendgrid.com","utm_medium":"email","utm_term":"","utm_content":"","utm_campaign":"website"}
  */
-final class GoogleAnalyticsSettings extends \Dmorenof\SdkRuntime\DTO
+final class GoogleAnalyticsSettings extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates if Google Analytics is enabled.

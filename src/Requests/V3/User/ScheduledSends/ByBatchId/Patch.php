@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\User\ScheduledSends\ByBatchId;
 /**
  * Example: {"status":"pause"}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'status',

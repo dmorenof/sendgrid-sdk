@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Singlesend;
 /**
  * singlesend_search
  */
-final class Search extends \Dmorenof\SdkRuntime\DTO
+final class Search extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'categories' => [

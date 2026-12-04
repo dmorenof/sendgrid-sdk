@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\AccessSettings\Whitelist;
 /**
  * Example: {"ips":[{"ip":"192.168.1.1"},{"ip":"192.*.*.*"},{"ip":"192.168.1.3/32"}]}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ips',

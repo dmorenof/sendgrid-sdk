@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Validations\Email\Post\Result;
 /**
  * Granular checks for email address validity.
  */
-final class ResultChecksResponse extends \Dmorenof\SdkRuntime\DTO
+final class ResultChecksResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'additional',

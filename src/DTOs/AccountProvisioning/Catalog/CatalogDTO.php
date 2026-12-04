@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\AccountProvisioning\Catalog;
 /**
  * CatalogEntry
  */
-final class CatalogDTO extends \Dmorenof\SdkRuntime\DTO
+final class CatalogDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Set of entitlements the specified offering comes with

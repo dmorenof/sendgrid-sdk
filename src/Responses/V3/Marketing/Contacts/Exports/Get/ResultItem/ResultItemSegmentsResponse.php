@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Marketing\Contacts\Exports\Get\ResultItem;
 
-final class ResultItemSegmentsResponse extends \Dmorenof\SdkRuntime\DTO
+final class ResultItemSegmentsResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $ID;
     public string $Name;

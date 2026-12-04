@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Marketing\Contacts\ByContactId\Identifiers;
 /**
  * Indicates that the deletion is queued for processing. Check the job status with the Import Contacts Status endpoint.
  */
-final class Delete extends \Dmorenof\SdkRuntime\DTO
+final class Delete extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'job_id',

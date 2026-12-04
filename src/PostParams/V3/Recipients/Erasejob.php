@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\PostParams\V3\Recipients;
 
-final class Erasejob extends \Dmorenof\SdkRuntime\DTO
+final class Erasejob extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'body',

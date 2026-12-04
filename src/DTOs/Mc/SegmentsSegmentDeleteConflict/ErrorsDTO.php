@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Mc\SegmentsSegmentDeleteConflict;
 
-final class ErrorsDTO extends \Dmorenof\SdkRuntime\DTO
+final class ErrorsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'field',
@@ -29,7 +29,7 @@ final class ErrorsDTO extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'field' => is_string($value) ? $this->field = $value : parent::assignMember($name, $value),
             'message' => is_string($value) ? $this->message = $value : parent::assignMember($name, $value),
-            'resources' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->resources = new \SendGridSDK\Collections\Mc\SegmentsSegmentDeleteConflict\ErrorsItem\ResourcesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SendGridSDK\DTOs\Mc\SegmentsInUseResource::class)) : parent::assignMember($name, $value),
+            'resources' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->resources = new \SendGridSDK\Collections\Mc\SegmentsSegmentDeleteConflict\ErrorsItem\ResourcesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendGridSDK\DTOs\Mc\SegmentsInUseResource::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

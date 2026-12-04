@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\GetParams\V3\Suppression;
 
-final class Bounces extends \Dmorenof\SdkRuntime\DTO
+final class Bounces extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'Accept',

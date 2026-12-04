@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Singlesend\Response;
 
-final class WarningsDTO extends \Dmorenof\SdkRuntime\DTO
+final class WarningsDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $field;
     public string $message;

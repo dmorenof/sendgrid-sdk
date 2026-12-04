@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * AutmoationsLinkStatsResponse
  */
-final class AutmoationsLinkStatsResponse extends \Dmorenof\SdkRuntime\DTO
+final class AutmoationsLinkStatsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         '_metadata',

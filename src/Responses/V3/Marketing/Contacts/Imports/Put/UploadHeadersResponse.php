@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Marketing\Contacts\Imports\Put;
 
-final class UploadHeadersResponse extends \Dmorenof\SdkRuntime\DTO
+final class UploadHeadersResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'header',

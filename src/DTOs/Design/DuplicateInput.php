@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Design;
  * Design Duplicate Design Input
  * Example: {"name":"Ahoy, Cake or Pie Cafe!","editor":"design"}
  */
-final class DuplicateInput extends \Dmorenof\SdkRuntime\DTO
+final class DuplicateInput extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The editor used in the UI.

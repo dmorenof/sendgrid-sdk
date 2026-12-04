@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\AuthenticatedDomain;
 /**
  * The DNS records used to authenticate the sending domain.
  */
-final class DnsDTO extends \Dmorenof\SdkRuntime\DTO
+final class DnsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'dkim1',

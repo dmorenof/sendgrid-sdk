@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Marketing\Contacts\ByContactId\Identifiers;
 /**
  * Example: {"identifier_type":"PHONENUMBERID","identifier_value":"15555555555"}
  */
-final class Delete extends \Dmorenof\SdkRuntime\DTO
+final class Delete extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'identifier_type',

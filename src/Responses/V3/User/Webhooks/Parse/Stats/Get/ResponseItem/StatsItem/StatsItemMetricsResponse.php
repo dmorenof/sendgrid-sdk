@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\User\Webhooks\Parse\Stats\Get\ResponseItem\StatsItem;
 
-final class StatsItemMetricsResponse extends \Dmorenof\SdkRuntime\DTO
+final class StatsItemMetricsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'received',

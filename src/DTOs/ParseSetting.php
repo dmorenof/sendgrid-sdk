@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs;
  * Parse Setting
  * Example: {"url":"http://email.myhostname.com","hostname":"myhostname.com","spam_check":false,"send_raw":true}
  */
-final class ParseSetting extends \Dmorenof\SdkRuntime\DTO
+final class ParseSetting extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A specific and unique domain or subdomain that you have created to use exclusively to parse your incoming email. For example, `parse.yourdomain.com`.

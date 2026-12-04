@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * Transactional Templates: Version Output Lean
  */
-final class TransactionalTemplatesVersionOutputLean extends \Dmorenof\SdkRuntime\DTO
+final class TransactionalTemplatesVersionOutputLean extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'name' => [

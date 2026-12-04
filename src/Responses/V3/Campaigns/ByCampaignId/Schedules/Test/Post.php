@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Campaigns\ByCampaignId\Schedules\Test;
 /**
  * Send a Test Campaign request
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'to',

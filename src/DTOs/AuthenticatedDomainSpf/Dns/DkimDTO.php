@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\AuthenticatedDomainSpf\Dns;
 /**
  * The DKIM record for messages sent using this authenticated domain.
  */
-final class DkimDTO extends \Dmorenof\SdkRuntime\DTO
+final class DkimDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'data',

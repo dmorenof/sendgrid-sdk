@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\User\Webhooks\Parse\Stats\Get;
 
-final class ParseStatsResponse extends \Dmorenof\SdkRuntime\DTO
+final class ParseStatsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'date',

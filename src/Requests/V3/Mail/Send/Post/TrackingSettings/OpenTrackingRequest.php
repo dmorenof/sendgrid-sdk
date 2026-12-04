@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Mail\Send\Post\TrackingSettings;
 /**
  * Allows you to track if the email was opened by including a single transparent pixel image in the body of the message content. When the message is opened, a request for the pixel is sent. That request indicates to Twilio SendGrid that the message was opened.
  */
-final class OpenTrackingRequest extends \Dmorenof\SdkRuntime\DTO
+final class OpenTrackingRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates if this setting is enabled.

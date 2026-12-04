@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\Errors\V3\Scopes;
 
-final class GetStatus401Response extends \Dmorenof\SdkRuntime\DTO
+final class GetStatus401Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'errors',

@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Suppression\Blocks;
 /**
  * Example: {"delete_all":false,"emails":["example1&#64;example.com","example2&#64;example.com"]}
  */
-final class Delete extends \Dmorenof\SdkRuntime\DTO
+final class Delete extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates if you want to delete all blocked email addresses.

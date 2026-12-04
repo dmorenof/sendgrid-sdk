@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Design;
 /**
  * Design Output
  */
-final class Output extends \Dmorenof\SdkRuntime\DTO
+final class Output extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'html_content',

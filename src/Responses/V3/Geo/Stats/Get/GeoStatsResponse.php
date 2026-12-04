@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Geo\Stats\Get;
 
-final class GeoStatsResponse extends \Dmorenof\SdkRuntime\DTO
+final class GeoStatsResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The date that the statistics were gathered.

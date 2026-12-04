@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\AccountProvisioning;
  * Account
  * Example: {"id":"","created_at":"2022-01-02T15:04:05Z"}
  */
-final class Account extends \Dmorenof\SdkRuntime\DTO
+final class Account extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created_at',

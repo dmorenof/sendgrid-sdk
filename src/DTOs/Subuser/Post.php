@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Subuser;
  * Subuser::POST
  * Example: {"username":"example_subuser","user_id":1234,"email":"example&#64;example.com","credit_allocation":{"type":"unlimited"},"region":"global"}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'email',

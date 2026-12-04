@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs;
  * User Scheduled Send status
  * Example: {"batch_id":"HkJ5yLYULb7Rj8GKSx7u025ouWVlMgAi","status":"pause"}
  */
-final class ScheduledSendStatus extends \Dmorenof\SdkRuntime\DTO
+final class ScheduledSendStatus extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'batch_id',

@@ -8,7 +8,7 @@ namespace SendGridSDK\Requests\V3\Campaigns\ByCampaignId;
  * Update a Campaign request
  * Example: {"title":"May Newsletter","subject":"New Products for Summer!","categories":["summer line"],"html_content":"<html><head><title></title></head><body><p>Check out our summer line!</p></body></html>","plain_content":"Check out our summer line!"}
  */
-final class Patch extends \Dmorenof\SdkRuntime\DTO
+final class Patch extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'categories',

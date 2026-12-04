@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\GetParams\V3\Whitelabel\Domains;
 
-final class DefaultResource extends \Dmorenof\SdkRuntime\DTO
+final class DefaultResource extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Contactdb;
  * Create a Segment request
  * Example: {"name":"Last Name Miller","list_id":4,"conditions":[{"field":"last_name","value":"Miller","operator":"eq","and_or":""},{"field":"last_clicked","value":"01/02/2015","operator":"gt","and_or":"and"},{"field":"clicks.campaign_identifier","value":"513","operator":"eq","and_or":"or"}],"recipient_count":1234}
  */
-final class Segments extends \Dmorenof\SdkRuntime\DTO
+final class Segments extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'conditions',
@@ -35,7 +35,7 @@ final class Segments extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'conditions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->conditions = new \SendGridSDK\Collections\Contactdb\Segments\ConditionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SendGridSDK\DTOs\Contactdb\SegmentsConditions::class)) : parent::assignMember($name, $value),
+            'conditions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->conditions = new \SendGridSDK\Collections\Contactdb\Segments\ConditionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendGridSDK\DTOs\Contactdb\SegmentsConditions::class)) : parent::assignMember($name, $value),
             'list_id' => is_int($value) ? $this->list_id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'recipient_count' => is_float($value) ? $this->recipient_count = $value : parent::assignMember($name, $value),

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\PathParams\V3\Templates\ByTemplateId\Versions;
 
-final class ByVersionId extends \Dmorenof\SdkRuntime\DTO
+final class ByVersionId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'template_id',

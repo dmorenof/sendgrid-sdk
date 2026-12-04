@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\User;
  * User: Profile
  * Example: {"address":"1451 Larimer Street, 3rd floor","address2":"","city":"Denver, CO","company":"SendGrid","country":"US","first_name":"Matthew","last_name":"Bernier","phone":"7208788003","state":"CO","website":"http://sendgrid.com","zip":"80202"}
  */
-final class Profile extends \Dmorenof\SdkRuntime\DTO
+final class Profile extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The street address for this user profile.

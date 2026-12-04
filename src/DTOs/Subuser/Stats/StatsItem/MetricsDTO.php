@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\DTOs\Subuser\Stats\StatsItem;
 
-final class MetricsDTO extends \Dmorenof\SdkRuntime\DTO
+final class MetricsDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The number of emails that were not allowed to be delivered by ISPs.

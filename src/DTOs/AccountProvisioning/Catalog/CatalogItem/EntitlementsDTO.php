@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\AccountProvisioning\Catalog\CatalogItem;
 /**
  * Set of entitlements the specified offering comes with
  */
-final class EntitlementsDTO extends \Dmorenof\SdkRuntime\DTO
+final class EntitlementsDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Total number of email sends per month

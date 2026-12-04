@@ -10,7 +10,7 @@ namespace SendGridSDK\DTOs\AccountProvisioning;
  * An offering assigned to an account, including optional start and end dates indicating when the offering was activated and when it expires.
  * Example: {"name":"org.ei.free.v1","type":"package","quantity":1,"start_date":"2024-01-02T15:04:05Z","end_date":"2025-01-02T15:04:05Z"}
  */
-final class AssignedOfferingV1 extends \Dmorenof\SdkRuntime\DTO
+final class AssignedOfferingV1 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

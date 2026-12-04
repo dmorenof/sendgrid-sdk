@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Teammates\ByTeammateName\SubuserAccess;
 /**
  * Example: {"has_restricted_subuser_access":true,"subuser_access":[{"id":1234,"username":"examplesubuser","email":"subuser&#64;example.com","disabled":true,"permission_type":"admin","scopes":["billing.read"]}],"_metadata":{"next_params":{"limit":0,"after_subuser_id":0,"username":"string"}}}
  */
-final class Get extends \Dmorenof\SdkRuntime\DTO
+final class Get extends \SDKGenerator\Runtime\DTO
 {
     /**
      * This object contains response metadata. The presence of the `after_subuser_id` property in the metadata indicates that some items are still outstanding and have not been retrieved. You can use the `after_subuser_id` value to retrieve additional items with another request.

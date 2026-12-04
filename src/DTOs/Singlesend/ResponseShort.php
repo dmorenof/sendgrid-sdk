@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Singlesend;
 /**
  * singlesend_response_short
  */
-final class ResponseShort extends \Dmorenof\SdkRuntime\DTO
+final class ResponseShort extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'abtest',

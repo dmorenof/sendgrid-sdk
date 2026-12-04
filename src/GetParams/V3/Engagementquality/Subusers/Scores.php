@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\GetParams\V3\Engagementquality\Subusers;
 
-final class Scores extends \Dmorenof\SdkRuntime\DTO
+final class Scores extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'date',

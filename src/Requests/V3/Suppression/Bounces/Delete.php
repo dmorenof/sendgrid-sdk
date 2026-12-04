@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Suppression\Bounces;
 /**
  * Example: {"delete_all":false}
  */
-final class Delete extends \Dmorenof\SdkRuntime\DTO
+final class Delete extends \SDKGenerator\Runtime\DTO
 {
     /**
      * This parameter allows you to delete **every** email in your bounce list. This should not be used with the emails parameter.

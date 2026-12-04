@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\Errors\V3\Ips\Pools\ByPoolName;
 
-final class DeleteStatus404Response extends \Dmorenof\SdkRuntime\DTO
+final class DeleteStatus404Response extends \SDKGenerator\Runtime\DTO
 {
     /**
      * An error explaining why the pool could not be deleted.

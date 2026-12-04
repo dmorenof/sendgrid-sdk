@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Partners\Accounts\ByAccountID\Ips\Get;
 
-final class IpsResultResponse extends \Dmorenof\SdkRuntime\DTO
+final class IpsResultResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ip',

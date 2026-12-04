@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\AccessSettings\Activity\Get;
 
-final class ActivityResultResponse extends \Dmorenof\SdkRuntime\DTO
+final class ActivityResultResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'allowed',

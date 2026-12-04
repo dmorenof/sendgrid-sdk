@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Suppression\Bounces\Classifications\Get\ResultItem;
 
-final class ResultItemStatsResponse extends \Dmorenof\SdkRuntime\DTO
+final class ResultItemStatsResponse extends \SDKGenerator\Runtime\DTO
 {
     public \SendGridSDK\Enums\Classification $classification;
     public int $count;

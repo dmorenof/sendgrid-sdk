@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Marketing\Contacts\Count\Get\BillableBreakdow
 /**
  * A map of each subuser's billable contact usage. Each key is the subuser's ID and each value is the usage thus far this month.
  */
-final class BreakdownBreakdownResponse extends \Dmorenof\SdkRuntime\DTO
+final class BreakdownBreakdownResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array MODEL_VALIDATION = [
         'minProperties' => 0,

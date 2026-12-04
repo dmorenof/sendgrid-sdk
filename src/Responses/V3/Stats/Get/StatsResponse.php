@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Stats\Get;
 
-final class StatsResponse extends \Dmorenof\SdkRuntime\DTO
+final class StatsResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'date',

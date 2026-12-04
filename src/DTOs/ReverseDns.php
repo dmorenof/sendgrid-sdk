@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs;
  * Reverse DNS
  * Example: {"id":1,"ip":"192.168.1.1","rdns":"o1.email.example.com","users":[{"username":"john&#64;example.com","user_id":7},{"username":"jane&#64;example.com","user_id":8}],"subdomain":"email","domain":"example.com","valid":true,"legacy":false,"a_record":{"valid":true,"type":"a","host":"o1.email.example.com","data":"192.168.1.1"}}
  */
-final class ReverseDns extends \Dmorenof\SdkRuntime\DTO
+final class ReverseDns extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'a_record',

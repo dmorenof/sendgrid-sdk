@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Mail\Send\Post\TrackingSettings;
 /**
  * Allows you to enable tracking provided by Google Analytics. See [**Google Analytics and SendGrid Statistics**](https://docs.sendgrid.com/ui/analytics-and-reporting/google-analytics) for more information about this property.
  */
-final class SettingsGanalyticsRequest extends \Dmorenof\SdkRuntime\DTO
+final class SettingsGanalyticsRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates if this setting is enabled.

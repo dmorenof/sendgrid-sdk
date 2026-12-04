@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Suppression\InvalidEmails;
 /**
  * Example: {"delete_all":false,"emails":["example1&#64;example.com","example2&#64;example.com"]}
  */
-final class Delete extends \Dmorenof\SdkRuntime\DTO
+final class Delete extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates if you want to remove all email address from the invalid emails list.

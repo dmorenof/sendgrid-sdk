@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Mail;
  * Mail Settings: Bounce Purge
  * Example: {"enabled":false,"soft_bounces":1234,"hard_bounces":1234}
  */
-final class SettingsBouncePurge extends \Dmorenof\SdkRuntime\DTO
+final class SettingsBouncePurge extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates if the Bounce Purge mail setting is enabled.

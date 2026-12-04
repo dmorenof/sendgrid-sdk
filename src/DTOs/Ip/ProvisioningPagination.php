@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Ip;
  * Pagination
  * Example: {"last":"192.0.0.1"}
  */
-final class ProvisioningPagination extends \Dmorenof\SdkRuntime\DTO
+final class ProvisioningPagination extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The last item returned

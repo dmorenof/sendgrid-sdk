@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\PatchParams\V3\MailSettings;
 
-final class ForwardBounce extends \Dmorenof\SdkRuntime\DTO
+final class ForwardBounce extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

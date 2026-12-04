@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\PutParams\V3\User;
 
-final class Username extends \Dmorenof\SdkRuntime\DTO
+final class Username extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

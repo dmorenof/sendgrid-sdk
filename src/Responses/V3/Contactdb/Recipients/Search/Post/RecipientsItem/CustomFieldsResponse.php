@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Contactdb\Recipients\Search\Post\RecipientsItem;
 
-final class CustomFieldsResponse extends \Dmorenof\SdkRuntime\DTO
+final class CustomFieldsResponse extends \SDKGenerator\Runtime\DTO
 {
     public int $id;
     public string $name;

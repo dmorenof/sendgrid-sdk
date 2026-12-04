@@ -7,7 +7,7 @@ namespace SendGridSDK\Responses\V3\Marketing\Lists\ById\Contacts;
 /**
  * The removal is accepted and processing.
  */
-final class Delete extends \Dmorenof\SdkRuntime\DTO
+final class Delete extends \SDKGenerator\Runtime\DTO
 {
     /**
      * job_id of the async job

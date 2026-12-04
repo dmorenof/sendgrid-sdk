@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Sso\Certificates;
 /**
  * Example: {"public_certificate":"<your x509 certificate>","enabled":false,"integration_id":"b0b98502-9408-4b24-9e3d-31ed7cb15312"}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'integration_id',

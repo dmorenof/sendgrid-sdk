@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs;
  * Suppressions Request Body
  * Example: {"recipient_emails":["test1&#64;example.com","test2&#64;example.com"]}
  */
-final class SuppressionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class SuppressionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'recipient_emails',

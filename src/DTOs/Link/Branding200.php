@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Link;
 /**
  * Link Branding 200 Response
  */
-final class Branding200 extends \Dmorenof\SdkRuntime\DTO
+final class Branding200 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'default_',

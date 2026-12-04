@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs;
 /**
  * segment_response
  */
-final class Segment2xx extends \Dmorenof\SdkRuntime\DTO
+final class Segment2xx extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'contacts_count',
@@ -116,7 +116,7 @@ final class Segment2xx extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'contacts_count' => is_int($value) ? $this->contacts_count = $value : parent::assignMember($name, $value),
-            'contacts_sample' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contacts_sample = new \SendGridSDK\Collections\FullSegment\ContactsSampleCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SendGridSDK\DTOs\Contact\Response::class)) : parent::assignMember($name, $value),
+            'contacts_sample' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contacts_sample = new \SendGridSDK\Collections\FullSegment\ContactsSampleCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendGridSDK\DTOs\Contact\Response::class)) : parent::assignMember($name, $value),
             'created_at' => is_string($value) ? $this->created_at = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'last_refreshed_at' => is_string($value) ? $this->last_refreshed_at = $value : parent::assignMember($name, $value),

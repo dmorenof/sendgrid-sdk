@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Marketing\FieldDefinitions\Get;
 
-final class ReservedFieldsResponse extends \Dmorenof\SdkRuntime\DTO
+final class ReservedFieldsResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'name' => [

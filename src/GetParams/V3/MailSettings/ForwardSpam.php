@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\GetParams\V3\MailSettings;
 
-final class ForwardSpam extends \Dmorenof\SdkRuntime\DTO
+final class ForwardSpam extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

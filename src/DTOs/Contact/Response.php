@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs\Contact;
  * contact_response
  * Example: {"id":"47d23ab0-d895-4359-a0d1-ffc7a6fc7e70","email":"abcd&#64;gmail.com","alternate_emails":["abcd&#64;yahoo.com","abcd&#64;hotmail.com"],"first_name":"Ab","last_name":"Cd","address_line_1":"street address / P.O. box / CompanyName / c/o","address_line_2":"apartment, suite, unit, building, floor etc","city":"Redwood City","state_province_region":"CA","postal_code":94063,"country":"USA","custom_fields":{"custom_field_name1":"custom_field_value1","custom_field_name2":"custom_field_value2"}}
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address_line_1',

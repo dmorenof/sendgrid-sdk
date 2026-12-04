@@ -7,7 +7,7 @@ namespace SendGridSDK\Requests\V3\Whitelabel\Links\ByLinkId\Subuser;
 /**
  * Example: {"username":"jane&#64;example.com"}
  */
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The username of the subuser account that you want to associate the branded link with.

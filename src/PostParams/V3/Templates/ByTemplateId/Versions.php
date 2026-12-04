@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\PostParams\V3\Templates\ByTemplateId;
 
-final class Versions extends \Dmorenof\SdkRuntime\DTO
+final class Versions extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

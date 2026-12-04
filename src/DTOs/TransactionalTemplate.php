@@ -8,7 +8,7 @@ namespace SendGridSDK\DTOs;
  * Transactional Templates: Template
  * Example: {"id":"33feeff2-5069-43fe-8853-428651e5be79","name":"example_name","updated_at":"2021-04-28 13:12:46","warning":{"message":"Sample warning message"},"generation":"legacy"}
  */
-final class TransactionalTemplate extends \Dmorenof\SdkRuntime\DTO
+final class TransactionalTemplate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'generation',
@@ -75,7 +75,7 @@ final class TransactionalTemplate extends \Dmorenof\SdkRuntime\DTO
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'updated_at' => is_string($value) ? $this->updated_at = $value : parent::assignMember($name, $value),
-            'versions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->versions = new \SendGridSDK\Collections\TransactionalTemplate\VersionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SendGridSDK\DTOs\TransactionalTemplatesVersionOutputLean::class)) : parent::assignMember($name, $value),
+            'versions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->versions = new \SendGridSDK\Collections\TransactionalTemplate\VersionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendGridSDK\DTOs\TransactionalTemplatesVersionOutputLean::class)) : parent::assignMember($name, $value),
             'warning' => $value instanceof \stdClass ? $this->warning = new \SendGridSDK\DTOs\TransactionalTemplate\Warning($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

@@ -7,7 +7,7 @@ namespace SendGridSDK\DTOs\Email\LogsGetMessageById;
 /**
  * Detailed information for the specified message, including all events related to the message.
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'api_key_id',

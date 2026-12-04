@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Whitelabel\Ips\ById\Validate\Post\ValidationResults;
 
-final class ARecordResponse extends \Dmorenof\SdkRuntime\DTO
+final class ARecordResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'reason',

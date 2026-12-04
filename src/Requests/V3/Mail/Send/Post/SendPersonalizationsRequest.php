@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Requests\V3\Mail\Send\Post;
 
-final class SendPersonalizationsRequest extends \Dmorenof\SdkRuntime\DTO
+final class SendPersonalizationsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'to',
@@ -94,12 +94,12 @@ final class SendPersonalizationsRequest extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'bcc' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->bcc = new \SendGridSDK\Collections\V3\Mail\Send\Post\PersonalizationsItem\PersonalizationsItemBccCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SendGridSDK\DTOs\Mail\To::class)) : parent::assignMember($name, $value),
-            'cc' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->cc = new \SendGridSDK\Collections\V3\Mail\Send\Post\PersonalizationsItem\PersonalizationsItemBccCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SendGridSDK\DTOs\Mail\To::class)) : parent::assignMember($name, $value),
+            'bcc' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->bcc = new \SendGridSDK\Collections\V3\Mail\Send\Post\PersonalizationsItem\PersonalizationsItemBccCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendGridSDK\DTOs\Mail\To::class)) : parent::assignMember($name, $value),
+            'cc' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->cc = new \SendGridSDK\Collections\V3\Mail\Send\Post\PersonalizationsItem\PersonalizationsItemBccCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendGridSDK\DTOs\Mail\To::class)) : parent::assignMember($name, $value),
             'from' => $value instanceof \stdClass ? $this->from = new \SendGridSDK\DTOs\Mail\From($value) : parent::assignMember($name, $value),
             'send_at' => is_int($value) ? $this->send_at = $value : parent::assignMember($name, $value),
             'subject' => is_string($value) ? $this->subject = $value : parent::assignMember($name, $value),
-            'to' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->to = new \SendGridSDK\Collections\V3\Mail\Send\Post\PersonalizationsItem\PersonalizationsItemBccCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SendGridSDK\DTOs\Mail\To::class)) : parent::assignMember($name, $value),
+            'to' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->to = new \SendGridSDK\Collections\V3\Mail\Send\Post\PersonalizationsItem\PersonalizationsItemBccCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendGridSDK\DTOs\Mail\To::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

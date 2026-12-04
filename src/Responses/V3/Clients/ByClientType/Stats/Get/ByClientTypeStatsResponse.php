@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\Responses\V3\Clients\ByClientType\Stats\Get;
 
-final class ByClientTypeStatsResponse extends \Dmorenof\SdkRuntime\DTO
+final class ByClientTypeStatsResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The date that the statistics were gathered.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\GetParams\V3\User\Webhooks\Parse;
 
-final class Settings extends \Dmorenof\SdkRuntime\DTO
+final class Settings extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendGridSDK\PostParams\V3\User\Webhooks\Event;
 
-final class Test extends \Dmorenof\SdkRuntime\DTO
+final class Test extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],
